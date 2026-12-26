@@ -3,6 +3,7 @@ title: "ha-att-cs: Hadamard-Free Fermion-to-Qubit Mappings for Quantum Chemistry
 message: "If you use ha-att-cs in your research, please cite this software."
 type: software
 version: 0.3.4
+doi: "10.5281/zenodo.25652364"
 date-released: "2026-12-26"
 license: Apache-2.0
 repository-code: "https://github.com/ipekbayrak/ha-att-cs"

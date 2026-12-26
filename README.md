@@ -1,5 +1,6 @@
 # `ha-att-cs` (v0.3.4): Hadamard-Free Fermion-to-Qubit Mappings for Quantum Chemistry
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25652364.svg)](https://doi.org/10.5281/zenodo.25652364)
 [![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](pyproject.toml)
 
