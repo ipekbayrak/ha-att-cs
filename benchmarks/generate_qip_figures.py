@@ -459,7 +459,7 @@ def make_fig3(comp: dict, tket: dict, out_dir: Path):
         ("HATT (Official)", "HATT", C_HATT),
         ("JW-Fiedler", "JW-Fiedler", C_JWF),
         ("HATT-Weighted", "HATT-Wtd.", C_HATTW),
-        ("RSD-5Class (Best-5)", "RSD-B5*", C_RSD),
+        ("RSD-5Class (Best-5)", "pRSD-B5*", C_RSD),
         ("HFCS (Default)", "HFCS*", C_HFCS),
     ]
     w = 0.136
@@ -497,7 +497,7 @@ def make_fig3(comp: dict, tket: dict, out_dir: Path):
         ("Bonsai-HH (BFS)", "Bonsai-HH", C_BONS),
         ("JW-Fiedler", "JW-Fiedler", C_JWF),
         ("HATT-Weighted", "HATT-Wtd.", C_HATTW),
-        ("RSD-5Class (Best-5)", "RSD-B5*", C_RSD),
+        ("RSD-5Class (Best-5)", "pRSD-B5*", C_RSD),
         ("HFCS (Default)", "HFCS*", C_HFCS),
     ]
     for i, (mkey, mlbl, col) in enumerate(m_specs_b):
@@ -534,10 +534,10 @@ def make_fig3(comp: dict, tket: dict, out_dir: Path):
 
     ax2.axhline(1.0, color=C_BK, linestyle="--", linewidth=1.0, zorder=4, label="BK (=1.00)")
     ax2.axvline(6.5, color="#555555", linestyle="-.", linewidth=0.95, zorder=4)
-    ax2.text(2.95, 1.56, "8–16q Full Seq (5-seed GM)\nHFCS* & RSD-B5* 0.63×BK",
+    ax2.text(2.95, 1.56, "8–16q Full Seq (5-seed GM)\nHFCS* & pRSD-B5* 0.63×BK",
              ha="center", va="top", fontsize=6.3, fontweight="bold", color=C_SLATE, linespacing=1.22)
-    ax2.text(8.62, 1.56, "20–24q Top-600 (5-seed GM)\nB5* 0.49, HATT-W 0.52, HFCS* 0.54",
-             ha="center", va="top", fontsize=6.2, fontweight="bold", color=C_HFCS, linespacing=1.22)
+    ax2.text(8.62, 1.56, "20–24q Top-600 (5-seed GM)\npRSD-B5* 0.49, HATT-W 0.52, HFCS* 0.54",
+             ha="center", va="top", fontsize=6.0, fontweight="bold", color=C_HFCS, linespacing=1.22)
 
     ax2.set_xticks(x)
     ax2.set_xticklabels(labels, fontsize=7.2)
@@ -553,7 +553,7 @@ def make_fig3(comp: dict, tket: dict, out_dir: Path):
     full_b = [b for b in benches if b["full_hh_transpiled"]]
     tk_by_name = {s["molecule"]: s for s in tket["systems"]}
     tk_order = [
-        ("RSD-5Class (Best-5)", "RSD-B5*"),
+        ("RSD-5Class (Best-5)", "pRSD-B5*"),
         ("HFCS (Default)", "HFCS*"),
         ("SA-5Class (L)", "SA-5C*"),
         ("Yu-SA (Unr. 9-Class)", "Yu-9C*"),
@@ -611,7 +611,7 @@ def make_fig4(aer: dict, out_dir: Path):
     order = [
         ("HFCS (Default)", "HFCS*"),
         ("SA-5Class (L)", "SA-5C*"),
-        ("RSD-5Class (Best-5)", "RSD-B5*"),
+        ("RSD-5Class (Best-5)", "pRSD-B5*"),
         ("HATT-Weighted", "HATT-W"),
         ("JW-Fiedler", "JW-F"),
         ("Jordan-Wigner", "JW"),
@@ -792,14 +792,15 @@ def make_fig5(comp: dict, aer: dict, tket: dict, out_dir: Path):
     lines = l1 + l2
     ax2.legend(lines, [l.get_label() for l in lines], frameon=False, fontsize=6.6, loc="upper left")
 
-    # --- Panel (c): 8-Workload x 7-Encoding Annotated Winner Heatmap ---
+    # --- Panel (c): 9-Workload x 8-Encoding Annotated Winner Heatmap ---
     cols = [
         ("HFCS (Default)", "HFCS*"),
-        ("RSD-5Class (Best-5)", "RSD-B5*"),
+        ("RSD-5Class (Best-5)", "pRSD-B5*"),
         ("SA-5Class (L)", "SA-5C*"),
         ("Yu-SA (5-Class)", "Yu-5C*"),
         ("HATT-Weighted", "HATT-W"),
         ("JW-Fiedler", "JW-F"),
+        ("Jordan-Wigner", "JW"),
         ("Bravyi-Kitaev", "BK"),
     ]
 
@@ -895,7 +896,7 @@ def make_fig5(comp: dict, aer: dict, tket: dict, out_dir: Path):
             tc = "#FFFFFF" if val_s >= 0.68 else "#1F2D3D"
             ax3.text(
                 ci, ri, cell_texts[ri][ci], ha="center", va="center",
-                fontsize=6.5 if fmt_fn is not None else 5.8,
+                fontsize=6.1 if fmt_fn is not None else 5.2,
                 fontweight="bold" if is_best[ri][ci] else "normal",
                 color=tc,
             )
@@ -909,7 +910,7 @@ def make_fig5(comp: dict, aer: dict, tket: dict, out_dir: Path):
         sp.set_visible(False)
 
     ax3.set_xticks(range(n_cols))
-    ax3.set_xticklabels([c[1] for c in cols], fontsize=7.2, fontweight="bold")
+    ax3.set_xticklabels([c[1] for c in cols], fontsize=6.6, fontweight="bold")
     ax3.xaxis.tick_top()
     ax3.tick_params(axis="x", which="both", length=0, pad=3)
     ax3.set_yticks(range(n_rows))
@@ -918,8 +919,8 @@ def make_fig5(comp: dict, aer: dict, tket: dict, out_dir: Path):
 
     fig.text(
         0.50, 0.497,
-        "(c) Workload-to-encoding performance matrix (all seven displayed encodings guarantee 0 HF-CZ)",
-        ha="center", va="center", fontsize=7.6, fontweight="bold", color="#111111",
+        "(c) Workload-to-encoding performance matrix (all eight displayed encodings guarantee 0 HF-CZ)",
+        ha="center", va="center", fontsize=7.5, fontweight="bold", color="#111111",
     )
     fig.text(
         0.50, 0.468,

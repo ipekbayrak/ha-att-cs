@@ -57,7 +57,7 @@ def generate_qip_tables(comp_path: Path, aer_path: Path, tket_path: Path, out_di
 
     t1 = [
         r"\begin{table}[t]",
-        r"\caption{Eleven molecular active spaces drawn from five chemical systems (PySCF~2.15.0 MP2 natural orbitals, interleaved spin-orbital order). $^\dagger$Constrained MMFF94s geometry ($r_{\mathrm{NC}}=1.95\;\text{\AA}$, $\angle_{\mathrm{OCO}}=138^\circ$; \texttt{oxa\_ma\_co2\_ts.xyz}). Diag.\ $L_1$ is the pure-$Z$ share of Jordan--Wigner $L_1$ weight.}\label{tab:molecules}",
+        r"\caption{Eleven molecular active spaces drawn from five chemical systems (PySCF~2.15.0 MP2 natural orbitals, interleaved spin-orbital order). $^\dagger$Constrained MMFF94s nucleophilic-approach geometry ($r_{\mathrm{NC}}=1.95\;\text{\AA}$, $\angle_{\mathrm{OCO}}=138^\circ$; the \texttt{ts} tag in \texttt{oxa\_ma\_co2\_ts.xyz} is a label for this constrained geometry, not a DFT-optimized transition state). Diag.\ $L_1$ is the pure-$Z$ share of Jordan--Wigner $L_1$ weight.}\label{tab:molecules}",
         r"\centering",
         r"\fontsize{7.2}{8.6}\selectfont",
         r"\setlength{\tabcolsep}{1.8pt}",
@@ -124,9 +124,9 @@ def generate_qip_tables(comp_path: Path, aer_path: Path, tket_path: Path, out_di
         ("Yu-SA (5-Class)", r"Yu-SA (5C)$^{\ast,\mathrm{r}}$"),
         ("HATT-Weighted", r"HATT-Weighted"),
         ("SA-5Class (L)", r"SA-5C ($\mathcal{L}$)$^{\ast,\mathrm{r}}$"),
-        ("RSD-5Class (Med-5)", r"RSD-5C (Med-5$^\dagger$)$^{\mathrm{r}}$~\cite{yang2026rsd}"),
-        ("RSD-5Class (Best-3)", r"RSD-5C (B3)$^{\ast,\mathrm{r}}$~\cite{yang2026rsd}"),
-        ("RSD-5Class (Best-5)", r"RSD-5C (B5)$^{\ast,\mathrm{r}}$~\cite{yang2026rsd}"),
+        ("RSD-5Class (Med-5)", r"pRSD-5C (Med-5$^\dagger$)$^{\mathrm{r}}$~\cite{yang2026rsd}"),
+        ("RSD-5Class (Best-3)", r"pRSD-5C (B3)$^{\ast,\mathrm{r}}$~\cite{yang2026rsd}"),
+        ("RSD-5Class (Best-5)", r"pRSD-5C (B5)$^{\ast,\mathrm{r}}$~\cite{yang2026rsd}"),
         ("HFCS (Greedy-Only)", r"HFCS (Greedy)"),
         ("HFCS (No-S_CNOT)", r"HFCS (No-S)$^\ast$"),
         ("HFCS (Span-2 Local)", r"HFCS (Span-2)"),
@@ -167,7 +167,7 @@ def generate_qip_tables(comp_path: Path, aer_path: Path, tket_path: Path, out_di
 
     t2 = [
         r"\begin{table}[t]",
-        r"\caption{Algebraic and logical geometric-mean ratios relative to Bravyi--Kitaev (1.000; lower is better) across all 11 active spaces (8--24q). Markers: $^\ast$symmetric 5-seed mean (\texttt{42..442}); $^{\mathrm{r}}$in-package re-implementation; $^\dagger$1-run time ($5$ runs total $7.21\;\mathrm{s}$); \texttt{1s} single base seed (\texttt{42}). Max $t$ gives same-session \texttt{seed=42} 24q runtime (5-seed \texttt{HFCS} max $4.64\;\mathrm{s}$ plus $0.011\;\mathrm{s}$ verification). Bold marks the lowest value among the 18 constrained/external rows.}\label{tab:algebraic}",
+        r"\caption{Algebraic and logical geometric-mean ratios relative to Bravyi--Kitaev (1.000; lower is better) across all 11 active spaces (8--24q). Markers: $^\ast$symmetric 5-seed mean (\texttt{42..442}); $^{\mathrm{r}}$in-package re-implementation (\texttt{pRSD-5C}: 2-qubit randomized pair descent in the 5-class subgroup, inspired by multi-qubit RSD~\cite{yang2026rsd}); $^\dagger$1-run time ($5$ runs total $7.21\;\mathrm{s}$); \texttt{1s} single base seed (\texttt{42}). Max $t$ gives same-session \texttt{seed=42} 24q runtime (5-seed \texttt{HFCS} max $4.64\;\mathrm{s}$ plus $0.011\;\mathrm{s}$ verification). Bold marks the lowest value among the 18 constrained/external rows (excluding the single-seed unconstrained \texttt{HFCS} ablation at the bottom).}\label{tab:algebraic}",
         r"\centering",
         r"\fontsize{7.2}{8.6}\selectfont",
         r"\setlength{\tabcolsep}{2.2pt}",
@@ -190,7 +190,7 @@ def generate_qip_tables(comp_path: Path, aer_path: Path, tket_path: Path, out_di
 
     t2b = [
         r"\begin{table}[t]",
-        r"\caption{Symmetric IBM heavy-hex compilation ratios relative to Bravyi--Kitaev (1.000; median Depth / median CZ, lower is better). Full-Seq and Full-PN use 15 SABRE seeds across all 7 active spaces $\le 16$q (100\% of terms); \textbf{TKET-PN} evaluates external Quantinuum \texttt{pytket} \texttt{PauliSimp} + 5-seed \texttt{ibm\_kingston} routing across the 14 representative rows; T600 and T200 cover the 4 active spaces at 20--24q (600 and 200 largest terms; T200 is \texttt{seed=42}). The bottom row reports the absolute geometric-mean BK depth and CZ counts for direct cross-compiler comparison. Markers follow Table~\ref{tab:algebraic}; bold marks the best among the 18 constrained/external rows.}\label{tab:heavyhex}",
+        r"\caption{Symmetric IBM heavy-hex compilation ratios relative to Bravyi--Kitaev (1.000; median Depth / median CZ, lower is better). Full-Seq and Full-PN use 15 SABRE seeds across all 7 active spaces $\le 16$q (100\% of terms); \textbf{TKET-PN} evaluates external Quantinuum \texttt{pytket} \texttt{PauliSimp} + 5-seed \texttt{ibm\_kingston} routing across the 14 representative rows; T600 and T200 cover the 4 active spaces at 20--24q (600 and 200 largest terms; T200 is \texttt{seed=42}). The bottom row reports the absolute geometric-mean BK depth and CZ counts for direct cross-compiler comparison. Markers follow Table~\ref{tab:algebraic}; bold marks the best among the 18 constrained/external rows (excluding the single-seed unconstrained \texttt{HFCS} ablation above the reference row).}\label{tab:heavyhex}",
         r"\centering",
         r"\fontsize{6.7}{8.1}\selectfont",
         r"\setlength{\tabcolsep}{1.1pt}",
@@ -259,7 +259,7 @@ def generate_qip_tables(comp_path: Path, aer_path: Path, tket_path: Path, out_di
 
     t3 = [
         r"\begin{table}[t]",
-        r"\caption{Post-$\mathbb{Z}_2$-tapering $\bar{w}_{L_1}$ (and Pauli-network CNOT count) across all 7 active spaces $\le 16$q (top; 5-seed means for starred methods; omitted baselines \texttt{JW-Fiedler} [$0.860$], \texttt{Bonsai-HH} [$0.843$], \texttt{HATT-Weighted} [$0.825$], \texttt{RSD-B3}$^\ast$ [$0.822$], and \texttt{RSD-B5}$^\ast$ [$0.815$] are archived in JSON), and 3-seed $\alpha_{\mathrm{avg}}$ sensitivity across 4 systems (bottom; OXA 8q, LiH 10q, H$_2$O 12q, N$_2$ 12q). Tapered reference energies agree to $<10^{-9}\;\mathrm{Ha}$. Bold marks the lowest post-tapering $\bar{w}_{L_1}$ among the six displayed columns (and best column entry in the bottom sweep).}\label{tab:tapering_alpha}",
+        r"\caption{Post-$\mathbb{Z}_2$-tapering $\bar{w}_{L_1}$ (and Pauli-network CNOT count) across all 7 active spaces $\le 16$q (top; 5-seed means for starred methods; omitted baselines \texttt{JW-Fiedler} [$0.860$], \texttt{Bonsai-HH} [$0.843$], \texttt{HATT-Weighted} [$0.825$], \texttt{pRSD-B3}$^\ast$ [$0.822$], and \texttt{pRSD-B5}$^\ast$ [$0.815$] are archived in JSON), and 3-seed $\alpha_{\mathrm{avg}}$ sensitivity across 4 systems (bottom; OXA 8q, LiH 10q, H$_2$O 12q, N$_2$ 12q). Tapered reference energies agree to $<10^{-9}\;\mathrm{Ha}$. Bold marks the lowest post-tapering $\bar{w}_{L_1}$ among the six displayed columns (and best column entry in the bottom sweep).}\label{tab:tapering_alpha}",
         r"\centering",
         r"\fontsize{6.4}{7.8}\selectfont",
         r"\setlength{\tabcolsep}{1.0pt}",
@@ -330,7 +330,7 @@ def generate_qip_tables(comp_path: Path, aer_path: Path, tket_path: Path, out_di
         ("Yu-SA (5-Class)", r"Yu-SA (5C)$^\ast$"),
         ("HATT-Weighted", "HATT-Weighted"),
         ("SA-5Class (L)", r"SA-5C ($\mathcal{L}$)$^\ast$"),
-        ("RSD-5Class (Best-5)", r"RSD-5C (B5)$^\ast$"),
+        ("RSD-5Class (Best-5)", r"pRSD-5C (B5)$^\ast$"),
         ("HFCS (Default)", r"\textbf{HFCS (Def.)}$^\ast$"),
     ]
 
