@@ -43,7 +43,7 @@ from .qiskit_adapter import (
 )
 from .pennylane_adapter import to_pennylane_hamiltonian
 
-__version__ = "0.3.5"
+__version__ = "0.3.6"
 
 __all__ = [
     "__version__",

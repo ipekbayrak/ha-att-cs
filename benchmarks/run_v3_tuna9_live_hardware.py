@@ -420,9 +420,8 @@ def main():
                 "target_hits": hits,
                 "p_raw": round(p_raw, 6),
                 "top5_counts": [[k_b, int(v_b)] for k_b, v_b in top5],
+                "full_counts": {k_b: int(v_b) for k_b, v_b in sorted(counts.items(), key=lambda x: (-x[1], x[0]))},
             }
-            if b_name.startswith("cal_"):
-                rec["full_counts"] = {k_b: int(v_b) for k_b, v_b in counts.items()}
             records.append(rec)
 
         summary_str = " | ".join(f"{r['label'].split()[0]}:{r['p_raw']:.3f}({r['mirror_cz']}CZ)" for r in records)

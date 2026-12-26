@@ -932,21 +932,21 @@ def test_v034_checks_cli_help_and_non_overwriting_defaults():
 
 
 def test_tuna9_live_hardware_archive_and_non_overwriting_defaults():
-    """Verify archived QuTech Tuna-9 live superconducting dataset schema, job IDs, and non-overwriting CLI."""
+    """Verify archived QuTech Tuna-9 live superconducting dataset schema, 70 full histograms, analysis script, and non-overwriting CLI."""
     import json
     from pathlib import Path
 
     root = Path(__file__).resolve().parent.parent / "benchmarks"
     data_path = root / "data" / "v3_tuna9_live_hardware.json"
     doc = json.loads(data_path.read_text())
-    assert doc["schema_version"] == "3.5-live-tuna9"
+    assert doc["schema_version"] == "3.6-live-tuna9"
     assert doc["backend"] == "Tuna-9"
     assert doc["physical_qubits"] == [0, 1, 2, 3, 4, 5, 6, 8]
     assert doc["excluded_qubit"] == 7
     assert doc["n_trajectories"] == 12
     assert len(doc["trajectories"]) == 12
     assert set(doc["calibration_batches"].keys()) == {"cal_pre", "cal_post"}
-    # Confirm all 70 hardware jobs carry distinct live Quantum Inspire job IDs and 4,096 shots
+    # Confirm all 70 hardware jobs carry distinct live Quantum Inspire job IDs and complete 4,096-shot histograms
     all_recs = (
         doc["calibration_batches"]["cal_pre"]["records"]
         + [r for tr in doc["trajectories"] for r in tr["records"]]
@@ -954,12 +954,22 @@ def test_tuna9_live_hardware_archive_and_non_overwriting_defaults():
     )
     assert len(all_recs) == 70
     assert len({r["job_id"] for r in all_recs}) == 70
-    assert all(r["shots"] == 4096 for r in all_recs)
-    # Confirm non-overwriting CLI defaults in both Tuna-9 scripts
+    for r in all_recs:
+        assert r["shots"] == 4096
+        fc = r["full_counts"]
+        assert isinstance(fc, dict) and sum(fc.values()) == 4096
+        assert fc.get(r["target"], 0) == r["target_hits"]
+    # Confirm archived diagnostics match reproducible analysis script
+    diag = doc["diagnostics"]
+    assert diag["within_batch_correlation"]["n_negative"] == 12
+    assert diag["per_qubit_marginal_error"]["Q0"]["circuits_single_flip_gt_target"] == 23
+    assert abs(diag["posthoc_q0_ignored_raw"]["paired_hfcs_vs"]["Bravyi-Kitaev"]["ratio_a_over_b"] - 1.709) < 0.01
+    # Confirm non-overwriting CLI defaults and zero personal paths
     run_src = (root / "run_v3_tuna9_live_hardware.py").read_text()
     fig_src = (root / "generate_tuna9_figure.py").read_text()
+    ana_src = (root / "analyze_v3_tuna9_hardware.py").read_text()
     assert "reproduced_v3_tuna9_live_hardware.json" in run_src
     assert "reproduced_tuna9_figures" in fig_src
-    assert "/Users/" not in run_src and "/Users/" not in fig_src
+    assert "/Users/" not in run_src and "/Users/" not in fig_src and "/Users/" not in ana_src
 
 

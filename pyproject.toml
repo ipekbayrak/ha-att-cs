@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ha-att-cs"
-version = "0.3.5"
+version = "0.3.6"
 description = "Coefficient-weighted Clifford-symplectic fermion-to-qubit mapping optimizer with guaranteed 0-CZ computational-basis reference states"
 readme = "README.md"
 license = "Apache-2.0"

@@ -1,4 +1,4 @@
-# `ha-att-cs` (v0.3.5): Hadamard-Free Fermion-to-Qubit Mappings for Quantum Chemistry
+# `ha-att-cs` (v0.3.6): Hadamard-Free Fermion-to-Qubit Mappings for Quantum Chemistry
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25652363.svg)](https://doi.org/10.5281/zenodo.25652363)
 [![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
@@ -56,7 +56,8 @@ python benchmarks/run_v3_routed_noise_and_qdrift.py # Writes reproduced_v3_route
 python benchmarks/run_v3_aer_5seed_and_tket.py     # Adds symmetric 5-seed Aer & external TKET PauliSimp benchmarks
 python benchmarks/run_v3_v034_checks.py            # Adds 8q/10q TKET Trotter-error checks, Pass 1/2 traces & 5-seed No-S_CNOT
 python benchmarks/run_v3_tuna9_live_hardware.py --dry-run  # Verifies 60 live QuTech Tuna-9 circuits (Statevector == 1.0)
-python benchmarks/generate_tuna9_figure.py         # Writes reproduced_tuna9_figures/fig6_tuna9_live_hardware.pdf
+python benchmarks/analyze_v3_tuna9_hardware.py             # Reproduces Tuna-9 stats, within-batch r & Q0 sensitivity
+python benchmarks/generate_tuna9_figure.py                 # Writes reproduced_tuna9_figures/fig6_tuna9_live_hardware.pdf
 python benchmarks/generate_qip_figures.py          # Writes reproduced_qip_figures/ (Figs. 1--5)
 python benchmarks/generate_qip_tables.py           # Writes reproduced_qip_tables/ (Tables 1--6)
 ```
