@@ -1,6 +1,6 @@
-# `ha-att-cs` (v0.3.4): Hadamard-Free Fermion-to-Qubit Mappings for Quantum Chemistry
+# `ha-att-cs` (v0.3.5): Hadamard-Free Fermion-to-Qubit Mappings for Quantum Chemistry
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25652364.svg)](https://doi.org/10.5281/zenodo.25652364)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25652363.svg)](https://doi.org/10.5281/zenodo.25652363)
 [![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](pyproject.toml)
 
@@ -49,14 +49,16 @@ print("Tapered qubits:", tap.n_qubits_original, "->", tap.n_qubits_tapered)
 ## Testing & Reproducibility
 
 ```bash
-pytest -v --cov=ha_att_cs                          # 32 tests (~7 s, 95% coverage)
+pytest -v --cov=ha_att_cs                          # 33 tests (~7 s, 95% coverage)
 python benchmarks/run_v3_benchmarks.py             # Writes reproduced_v3_comprehensive_benchmarks.json
 python benchmarks/run_v3_stochastic_5seed_sweep.py # Adds symmetric 5-seed spreads (schema v3.4) & Wilcoxon tests
 python benchmarks/run_v3_routed_noise_and_qdrift.py # Writes reproduced_v3_routed_noise_and_qdrift.json
 python benchmarks/run_v3_aer_5seed_and_tket.py     # Adds symmetric 5-seed Aer & external TKET PauliSimp benchmarks
 python benchmarks/run_v3_v034_checks.py            # Adds 8q/10q TKET Trotter-error checks, Pass 1/2 traces & 5-seed No-S_CNOT
-python benchmarks/generate_qip_figures.py          # Writes reproduced_qip_figures/ (QIP Figs. 1--5)
-python benchmarks/generate_qip_tables.py           # Writes reproduced_qip_tables/ (QIP Tables 1--6)
+python benchmarks/run_v3_tuna9_live_hardware.py --dry-run  # Verifies 60 live QuTech Tuna-9 circuits (Statevector == 1.0)
+python benchmarks/generate_tuna9_figure.py         # Writes reproduced_tuna9_figures/fig6_tuna9_live_hardware.pdf
+python benchmarks/generate_qip_figures.py          # Writes reproduced_qip_figures/ (Figs. 1--5)
+python benchmarks/generate_qip_tables.py           # Writes reproduced_qip_tables/ (Tables 1--6)
 ```
 
 See [REPRODUCE.md](REPRODUCE.md) and [docs/api.md](docs/api.md) for details.

@@ -2,8 +2,8 @@ cff-version: 1.2.0
 title: "ha-att-cs: Hadamard-Free Fermion-to-Qubit Mappings for Quantum Chemistry"
 message: "If you use ha-att-cs in your research, please cite this software."
 type: software
-version: 0.3.4
-doi: "10.5281/zenodo.25652364"
+version: 0.3.5
+doi: "10.5281/zenodo.25652363"
 date-released: "2026-12-26"
 license: Apache-2.0
 repository-code: "https://github.com/ipekbayrak/ha-att-cs"
@@ -13,10 +13,11 @@ abstract: >-
   for Hadamard-free fermion-to-qubit mappings in quantum chemistry. It implements
   the complete 5-class Hadamard-free two-qubit Clifford move set guaranteeing
   zero-CZ computational-basis reference preparation (HFCS), alongside upstream
-  HATT, HATT-Weighted, Metropolis simulated annealing, standalone RSD, exact Z2
-  qubit tapering, reduced-CZ graph-state synthesis, Pauli-network Trotter export,
-  and Qiskit 2.x / PennyLane adapters, together with archived heavy-hex routing,
-  external Quantinuum TKET, and calibrated Heron r2 noise benchmark datasets.
+  HATT, HATT-Weighted, Metropolis simulated annealing, standalone two-qubit
+  pair-RSD-5C, exact Z2 qubit tapering, reduced-CZ graph-state synthesis,
+  Pauli-network Trotter export, and Qiskit 2.x / PennyLane adapters, together
+  with archived heavy-hex routing, external Quantinuum TKET, calibrated Heron r2
+  noise, and live QuTech Tuna-9 superconducting hardware benchmark datasets.
 authors:
   - family-names: "İpekbayrak"
     given-names: "Mustafa"

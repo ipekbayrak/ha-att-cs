@@ -1,10 +1,10 @@
 {
-  "title": "ha-att-cs v0.3.4: Hadamard-Free Fermion-to-Qubit Mappings for Quantum Chemistry",
-  "description": "Open-source pure-NumPy-core Python library and reproducible benchmark suite for Hadamard-free fermion-to-qubit mappings in quantum chemistry. Implements the complete five-class Hadamard-free two-qubit Clifford move set guaranteeing zero-CZ computational-basis reference preparation (HFCS), alongside upstream HATT, HATT-Weighted, Metropolis simulated annealing, standalone RSD, exact Z2 qubit tapering, reduced-CZ graph-state reference synthesis, Pauli-network Trotter compilation, and Qiskit 2.x / PennyLane adapters, plus archived JSON benchmark datasets and reproduction scripts for 11 active spaces (5 chemical systems, 8-24 qubits) across IBM heavy-hex routing, external Quantinuum TKET synthesis, and calibrated Heron r2 noise simulations.",
+  "title": "ha-att-cs v0.3.5: Hadamard-Free Fermion-to-Qubit Mappings for Quantum Chemistry",
+  "description": "Open-source pure-NumPy-core Python library and reproducible benchmark suite for Hadamard-free fermion-to-qubit mappings in quantum chemistry. Implements the complete five-class Hadamard-free two-qubit Clifford move set guaranteeing zero-CZ computational-basis reference preparation (HFCS), alongside upstream HATT, HATT-Weighted, Metropolis simulated annealing, standalone two-qubit pair-RSD-5C, exact Z2 qubit tapering, reduced-CZ graph-state reference synthesis, Pauli-network Trotter compilation, and Qiskit 2.x / PennyLane adapters, plus archived JSON benchmark datasets and reproduction scripts for 11 active spaces (5 chemical systems, 8-24 qubits) across IBM heavy-hex routing, external Quantinuum TKET synthesis, calibrated Heron r2 noise simulations, and live interleaved QuTech Tuna-9 superconducting hardware validation (70 circuits x 4,096 shots).",
   "upload_type": "software",
   "access_right": "open",
   "license": "Apache-2.0",
-  "version": "0.3.4",
+  "version": "0.3.5",
   "creators": [
     {
       "name": "İpekbayrak, Mustafa",

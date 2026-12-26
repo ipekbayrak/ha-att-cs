@@ -930,3 +930,36 @@ def test_v034_checks_cli_help_and_non_overwriting_defaults():
     assert 'default=DATA / "reproduced_v3_comprehensive_benchmarks.json"' in src
     assert 'default=DATA / "reproduced_v3_tket_pauli_network.json"' in src
 
+
+def test_tuna9_live_hardware_archive_and_non_overwriting_defaults():
+    """Verify archived QuTech Tuna-9 live superconducting dataset schema, job IDs, and non-overwriting CLI."""
+    import json
+    from pathlib import Path
+
+    root = Path(__file__).resolve().parent.parent / "benchmarks"
+    data_path = root / "data" / "v3_tuna9_live_hardware.json"
+    doc = json.loads(data_path.read_text())
+    assert doc["schema_version"] == "3.5-live-tuna9"
+    assert doc["backend"] == "Tuna-9"
+    assert doc["physical_qubits"] == [0, 1, 2, 3, 4, 5, 6, 8]
+    assert doc["excluded_qubit"] == 7
+    assert doc["n_trajectories"] == 12
+    assert len(doc["trajectories"]) == 12
+    assert set(doc["calibration_batches"].keys()) == {"cal_pre", "cal_post"}
+    # Confirm all 70 hardware jobs carry distinct live Quantum Inspire job IDs and 4,096 shots
+    all_recs = (
+        doc["calibration_batches"]["cal_pre"]["records"]
+        + [r for tr in doc["trajectories"] for r in tr["records"]]
+        + doc["calibration_batches"]["cal_post"]["records"]
+    )
+    assert len(all_recs) == 70
+    assert len({r["job_id"] for r in all_recs}) == 70
+    assert all(r["shots"] == 4096 for r in all_recs)
+    # Confirm non-overwriting CLI defaults in both Tuna-9 scripts
+    run_src = (root / "run_v3_tuna9_live_hardware.py").read_text()
+    fig_src = (root / "generate_tuna9_figure.py").read_text()
+    assert "reproduced_v3_tuna9_live_hardware.json" in run_src
+    assert "reproduced_tuna9_figures" in fig_src
+    assert "/Users/" not in run_src and "/Users/" not in fig_src
+
+
