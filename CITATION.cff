@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-title: "ha-att-cs: Coefficient-Weighted Hadamard-Free Clifford-Symplectic Fermion-to-Qubit Encodings"
+title: "ha-att-cs: Hadamard-Free Fermion-to-Qubit Mappings for Quantum Chemistry"
 message: "If you use ha-att-cs in your research, please cite this software."
 type: software
 version: 0.3.4
@@ -8,21 +8,25 @@ license: Apache-2.0
 repository-code: "https://github.com/ipekbayrak/ha-att-cs"
 url: "https://github.com/ipekbayrak/ha-att-cs"
 abstract: >-
-  ha-att-cs is an open-source pure-NumPy-core Python library implementing HFCS
-  (Hadamard-Free Clifford-Symplectic) coefficient-weighted fermion-to-qubit mappings
-  with guaranteed zero-CZ computational-basis reference preparation via the complete
-  5-class Hadamard-free Clifford move set (Proposition 1), exact O(Mn) stabilizer
-  reference-energy verification up to 63 qubits, O(n^2) binary-rank entanglement
-  analysis, exact Z2 qubit tapering, reduced-CZ graph-state synthesis, Pauli-network
-  CNOT-cancelling Trotter export, and Qiskit/PennyLane adapters.
+  ha-att-cs is an open-source pure-NumPy-core Python library and benchmark suite
+  for Hadamard-free fermion-to-qubit mappings in quantum chemistry. It implements
+  the complete 5-class Hadamard-free two-qubit Clifford move set guaranteeing
+  zero-CZ computational-basis reference preparation (HFCS), alongside upstream
+  HATT, HATT-Weighted, Metropolis simulated annealing, standalone RSD, exact Z2
+  qubit tapering, reduced-CZ graph-state synthesis, Pauli-network Trotter export,
+  and Qiskit 2.x / PennyLane adapters, together with archived heavy-hex routing,
+  external Quantinuum TKET, and calibrated Heron r2 noise benchmark datasets.
 authors:
-  - family-names: Ipekbayrak
-    given-names: Mustafa
+  - family-names: "İpekbayrak"
+    given-names: "Mustafa"
     orcid: "https://orcid.org/0009-0007-6670-6689"
+    affiliation: "Independent Researcher, Adana, Turkey"
 keywords:
   - quantum-computing
   - quantum-chemistry
   - fermion-to-qubit-mapping
   - clifford-optimization
+  - heavy-hex
+  - open-source-software
   - qiskit
   - pennylane

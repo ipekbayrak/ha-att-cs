@@ -1,9 +1,9 @@
-# `ha-att-cs` (v0.3.4): Coefficient-Weighted Hadamard-Free Clifford-Symplectic Fermion-to-Qubit Encodings
+# `ha-att-cs` (v0.3.4): Hadamard-Free Fermion-to-Qubit Mappings for Quantum Chemistry
 
 [![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](pyproject.toml)
 
-`ha-att-cs` is a lightweight, **pure-NumPy-core** Python library for coefficient-weighted fermion-to-qubit mappings tailored to *ab initio* molecular electronic-structure Hamiltonians, with native **Qiskit 2.x** and **PennyLane** adapters, exact **$\mathbb{Z}_2$ qubit tapering**, reduced-CZ canonical graph-state reference synthesis, and linear/MST/Pauli-network Trotter compilation.
+`ha-att-cs` (named after its initial *Hamiltonian-Adaptive Ternary-Tree and Clifford–Symplectic* prototype; distinct from the external `HATT` package) is a lightweight, **pure-NumPy-core** Python library and benchmark suite for coefficient-weighted Hadamard-free fermion-to-qubit mappings tailored to *ab initio* molecular electronic-structure Hamiltonians, with native **Qiskit 2.x** and **PennyLane** adapters, exact **$\mathbb{Z}_2$ qubit tapering**, reduced-CZ canonical graph-state reference synthesis, and linear/MST/Pauli-network Trotter compilation.
 
 ## What It Includes
 
