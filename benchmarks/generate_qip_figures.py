@@ -175,7 +175,7 @@ def make_fig1(comp: dict, out_dir: Path):
     axb.add_patch(Rectangle((0.05, 5.25), 11.35, 4.45, facecolor="#FDF7F5", edgecolor="none", zorder=0))
     axb.add_patch(Rectangle((0.05, 5.25), 0.16, 4.45, facecolor=C_BK, edgecolor="none", zorder=1))
     axb.text(0.42, 9.48, "Unrestricted Clifford search (allows H)", fontsize=7.5, fontweight="bold", color=C_BK, va="top")
-    axb.text(0.42, 8.76, "Z→X mixing entangles reference state (0–13 CZ)", fontsize=6.6, color="#444444", va="top")
+    axb.text(0.42, 8.76, "Z→X mixing entangles reference (0–13 CZ in 8–24q suite)", fontsize=6.2, color="#444444", va="top")
 
     ys_top = [7.78, 7.06, 6.34, 5.62]
     for qi, y in enumerate(ys_top):
@@ -196,8 +196,8 @@ def make_fig1(comp: dict, out_dir: Path):
     for qi, (gx, gy) in enumerate(g_pts):
         axb.add_patch(Ellipse((gx, gy), width=0.58, height=0.60, facecolor="#FDEBD0", edgecolor=C_BK, lw=1.05, zorder=4))
         axb.text(gx, gy, f"$q_{qi}$", ha="center", va="center", fontsize=5.9, fontweight="bold", color=C_BK, zorder=5)
-    axb.text(8.62, 6.94, "Entangled\ncluster\n(0–13 CZ)", ha="left", va="center",
-             fontsize=6.6, fontweight="bold", color=C_BK, linespacing=1.22)
+    axb.text(8.62, 6.94, "4-qubit\ncluster\n(3 CZ shown)", ha="left", va="center",
+             fontsize=6.4, fontweight="bold", color=C_BK, linespacing=1.22)
 
     # Subtle hairline divider
     axb.plot([0.05, 11.40], [4.98, 4.98], color="#D5D8DC", lw=0.85)
