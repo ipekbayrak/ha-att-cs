@@ -1,0 +1,6542 @@
+{
+  "schema_version": "3.4",
+  "pytket_version": "2.18.6",
+  "tket_pipeline": "PauliSimp(Sets, Tree) -> CliffordSimp(allow_swaps=False) -> SynthesiseTket -> Qiskit opt_level=3 ibm_kingston SABRE (5 seeds: 42..46)",
+  "unitary_check_4q_fidelity": 1.0,
+  "elapsed_sec": 371.2,
+  "stochastic_5seed_methods": [
+    "Yu-SA (Unr. 9-Class)",
+    "Yu-SA (5-Class)",
+    "SA-5Class (L)",
+    "RSD-5Class (Best-5)",
+    "HFCS (Default)",
+    "HFCS (No-S_CNOT)"
+  ],
+  "geom_mean_vs_bk": {
+    "Jordan-Wigner": {
+      "logical_2q_ratio": 0.9647,
+      "dep_ratio": 0.9472,
+      "cz_ratio": 0.9589
+    },
+    "JW-Fiedler": {
+      "logical_2q_ratio": 0.8761,
+      "dep_ratio": 0.8226,
+      "cz_ratio": 0.8131
+    },
+    "Bravyi-Kitaev": {
+      "logical_2q_ratio": 1.0,
+      "dep_ratio": 1.0,
+      "cz_ratio": 1.0
+    },
+    "JKMN-Sibling": {
+      "logical_2q_ratio": 1.0628,
+      "dep_ratio": 1.0619,
+      "cz_ratio": 1.1241
+    },
+    "Bonsai-HH (BFS)": {
+      "logical_2q_ratio": 1.0427,
+      "dep_ratio": 1.0291,
+      "cz_ratio": 1.0704
+    },
+    "HATT (Official)": {
+      "logical_2q_ratio": 0.9207,
+      "dep_ratio": 0.8927,
+      "cz_ratio": 0.9074
+    },
+    "HATT-Weighted": {
+      "logical_2q_ratio": 0.8721,
+      "dep_ratio": 0.8241,
+      "cz_ratio": 0.8146
+    },
+    "Yu-SA (Unr. 9-Class)": {
+      "logical_2q_ratio": 0.8568,
+      "dep_ratio": 0.7877,
+      "cz_ratio": 0.7862
+    },
+    "Yu-SA (5-Class)": {
+      "logical_2q_ratio": 0.8574,
+      "dep_ratio": 0.8082,
+      "cz_ratio": 0.8109
+    },
+    "SA-5Class (L)": {
+      "logical_2q_ratio": 0.8239,
+      "dep_ratio": 0.7586,
+      "cz_ratio": 0.7579
+    },
+    "RSD-5Class (Best-5)": {
+      "logical_2q_ratio": 0.7953,
+      "dep_ratio": 0.7229,
+      "cz_ratio": 0.728
+    },
+    "HFCS (Span-2 Local)": {
+      "logical_2q_ratio": 0.8507,
+      "dep_ratio": 0.7953,
+      "cz_ratio": 0.787
+    },
+    "HFCS (Default)": {
+      "logical_2q_ratio": 0.805,
+      "dep_ratio": 0.7349,
+      "cz_ratio": 0.7382
+    },
+    "HFCS (No-S_CNOT)": {
+      "logical_2q_ratio": 0.8033,
+      "dep_ratio": 0.7374,
+      "cz_ratio": 0.7404
+    }
+  },
+  "systems": [
+    {
+      "molecule": "OXA-MA+CO2_8q",
+      "n_qubits": 8,
+      "methods": {
+        "Jordan-Wigner": {
+          "n_base_seeds": 1,
+          "logical_2q_mean": 1677.0,
+          "dep_med_mean": 8050.0,
+          "cz_med_mean": 4419.0,
+          "per_seed": {
+            "42": {
+              "logical_2q": 1677,
+              "dep_med": 8050.0,
+              "cz_med": 4419.0,
+              "dep_seeds": [
+                7876,
+                8050,
+                7840,
+                8145,
+                8109
+              ],
+              "cz_seeds": [
+                4285,
+                4402,
+                4443,
+                4487,
+                4419
+              ],
+              "elapsed_sec": 3.3
+            }
+          }
+        },
+        "JW-Fiedler": {
+          "n_base_seeds": 1,
+          "logical_2q_mean": 1763.0,
+          "dep_med_mean": 8353.0,
+          "cz_med_mean": 4590.0,
+          "per_seed": {
+            "42": {
+              "logical_2q": 1763,
+              "dep_med": 8353.0,
+              "cz_med": 4590.0,
+              "dep_seeds": [
+                8182,
+                8412,
+                8353,
+                8363,
+                8215
+              ],
+              "cz_seeds": [
+                4562,
+                4590,
+                4573,
+                4667,
+                4602
+              ],
+              "elapsed_sec": 3.57
+            }
+          }
+        },
+        "Bravyi-Kitaev": {
+          "n_base_seeds": 1,
+          "logical_2q_mean": 1704.0,
+          "dep_med_mean": 8563.0,
+          "cz_med_mean": 4490.0,
+          "per_seed": {
+            "42": {
+              "logical_2q": 1704,
+              "dep_med": 8563.0,
+              "cz_med": 4490.0,
+              "dep_seeds": [
+                8759,
+                8170,
+                8563,
+                8589,
+                8038
+              ],
+              "cz_seeds": [
+                4565,
+                4482,
+                4490,
+                4541,
+                4480
+              ],
+              "elapsed_sec": 3.54
+            }
+          }
+        },
+        "JKMN-Sibling": {
+          "n_base_seeds": 1,
+          "logical_2q_mean": 1846.0,
+          "dep_med_mean": 9377.0,
+          "cz_med_mean": 5150.0,
+          "per_seed": {
+            "42": {
+              "logical_2q": 1846,
+              "dep_med": 9377.0,
+              "cz_med": 5150.0,
+              "dep_seeds": [
+                9231,
+                9218,
+                9478,
+                9377,
+                9417
+              ],
+              "cz_seeds": [
+                5081,
+                5163,
+                5284,
+                5150,
+                5143
+              ],
+              "elapsed_sec": 3.52
+            }
+          }
+        },
+        "Bonsai-HH (BFS)": {
+          "n_base_seeds": 1,
+          "logical_2q_mean": 1771.0,
+          "dep_med_mean": 8633.0,
+          "cz_med_mean": 4762.0,
+          "per_seed": {
+            "42": {
+              "logical_2q": 1771,
+              "dep_med": 8633.0,
+              "cz_med": 4762.0,
+              "dep_seeds": [
+                8633,
+                8396,
+                8302,
+                8693,
+                8645
+              ],
+              "cz_seeds": [
+                4808,
+                4730,
+                4674,
+                4805,
+                4762
+              ],
+              "elapsed_sec": 3.55
+            }
+          }
+        },
+        "HATT (Official)": {
+          "n_base_seeds": 1,
+          "logical_2q_mean": 1789.0,
+          "dep_med_mean": 9099.0,
+          "cz_med_mean": 5047.0,
+          "per_seed": {
+            "42": {
+              "logical_2q": 1789,
+              "dep_med": 9099.0,
+              "cz_med": 5047.0,
+              "dep_seeds": [
+                9099,
+                9180,
+                8731,
+                9333,
+                8682
+              ],
+              "cz_seeds": [
+                5047,
+                5115,
+                4942,
+                5047,
+                5005
+              ],
+              "elapsed_sec": 3.54
+            }
+          }
+        },
+        "HATT-Weighted": {
+          "n_base_seeds": 1,
+          "logical_2q_mean": 1747.0,
+          "dep_med_mean": 8693.0,
+          "cz_med_mean": 4731.0,
+          "per_seed": {
+            "42": {
+              "logical_2q": 1747,
+              "dep_med": 8693.0,
+              "cz_med": 4731.0,
+              "dep_seeds": [
+                8781,
+                8660,
+                8693,
+                8544,
+                9010
+              ],
+              "cz_seeds": [
+                4731,
+                4734,
+                4658,
+                4783,
+                4713
+              ],
+              "elapsed_sec": 3.21
+            }
+          }
+        },
+        "Yu-SA (Unr. 9-Class)": {
+          "n_base_seeds": 5,
+          "logical_2q_mean": 1583.6,
+          "dep_med_mean": 7126.6,
+          "cz_med_mean": 3846.0,
+          "per_seed": {
+            "42": {
+              "logical_2q": 1648,
+              "dep_med": 7380.0,
+              "cz_med": 4041.0,
+              "dep_seeds": [
+                7544,
+                7380,
+                7443,
+                7293,
+                7254
+              ],
+              "cz_seeds": [
+                4105,
+                4100,
+                4041,
+                4034,
+                4017
+              ],
+              "elapsed_sec": 2.78
+            },
+            "142": {
+              "logical_2q": 1526,
+              "dep_med": 6798.0,
+              "cz_med": 3572.0,
+              "dep_seeds": [
+                6847,
+                6798,
+                6727,
+                6935,
+                6555
+              ],
+              "cz_seeds": [
+                3572,
+                3585,
+                3533,
+                3685,
+                3421
+              ],
+              "elapsed_sec": 2.57
+            },
+            "242": {
+              "logical_2q": 1603,
+              "dep_med": 7406.0,
+              "cz_med": 3997.0,
+              "dep_seeds": [
+                7243,
+                7419,
+                7543,
+                7406,
+                7153
+              ],
+              "cz_seeds": [
+                3882,
+                4113,
+                4090,
+                3984,
+                3997
+              ],
+              "elapsed_sec": 2.69
+            },
+            "342": {
+              "logical_2q": 1586,
+              "dep_med": 7024.0,
+              "cz_med": 3853.0,
+              "dep_seeds": [
+                6855,
+                7196,
+                7020,
+                7114,
+                7024
+              ],
+              "cz_seeds": [
+                3693,
+                3886,
+                3851,
+                3924,
+                3853
+              ],
+              "elapsed_sec": 2.68
+            },
+            "442": {
+              "logical_2q": 1555,
+              "dep_med": 7025.0,
+              "cz_med": 3767.0,
+              "dep_seeds": [
+                7034,
+                6938,
+                7086,
+                7025,
+                7014
+              ],
+              "cz_seeds": [
+                3792,
+                3811,
+                3767,
+                3736,
+                3743
+              ],
+              "elapsed_sec": 2.67
+            }
+          }
+        },
+        "Yu-SA (5-Class)": {
+          "n_base_seeds": 5,
+          "logical_2q_mean": 1534.6,
+          "dep_med_mean": 7335.8,
+          "cz_med_mean": 3892.2,
+          "per_seed": {
+            "42": {
+              "logical_2q": 1558,
+              "dep_med": 7603.0,
+              "cz_med": 3978.0,
+              "dep_seeds": [
+                7603,
+                7374,
+                7603,
+                7376,
+                7621
+              ],
+              "cz_seeds": [
+                3988,
+                3940,
+                3978,
+                3952,
+                4108
+              ],
+              "elapsed_sec": 2.32
+            },
+            "142": {
+              "logical_2q": 1533,
+              "dep_med": 7055.0,
+              "cz_med": 3756.0,
+              "dep_seeds": [
+                7079,
+                6923,
+                7135,
+                6986,
+                7055
+              ],
+              "cz_seeds": [
+                3808,
+                3753,
+                3802,
+                3688,
+                3756
+              ],
+              "elapsed_sec": 2.47
+            },
+            "242": {
+              "logical_2q": 1545,
+              "dep_med": 7529.0,
+              "cz_med": 4014.0,
+              "dep_seeds": [
+                7424,
+                7529,
+                7661,
+                7534,
+                7159
+              ],
+              "cz_seeds": [
+                3977,
+                4014,
+                4074,
+                4043,
+                3978
+              ],
+              "elapsed_sec": 2.5
+            },
+            "342": {
+              "logical_2q": 1498,
+              "dep_med": 7295.0,
+              "cz_med": 3848.0,
+              "dep_seeds": [
+                7119,
+                7295,
+                7364,
+                7303,
+                6801
+              ],
+              "cz_seeds": [
+                3825,
+                3868,
+                3851,
+                3848,
+                3817
+              ],
+              "elapsed_sec": 2.46
+            },
+            "442": {
+              "logical_2q": 1539,
+              "dep_med": 7197.0,
+              "cz_med": 3865.0,
+              "dep_seeds": [
+                7218,
+                7197,
+                7021,
+                7288,
+                7069
+              ],
+              "cz_seeds": [
+                3865,
+                3859,
+                3928,
+                3869,
+                3791
+              ],
+              "elapsed_sec": 2.42
+            }
+          }
+        },
+        "SA-5Class (L)": {
+          "n_base_seeds": 5,
+          "logical_2q_mean": 1586.0,
+          "dep_med_mean": 7317.4,
+          "cz_med_mean": 4003.8,
+          "per_seed": {
+            "42": {
+              "logical_2q": 1581,
+              "dep_med": 7185.0,
+              "cz_med": 4010.0,
+              "dep_seeds": [
+                7143,
+                7130,
+                7517,
+                7185,
+                7257
+              ],
+              "cz_seeds": [
+                3986,
+                3998,
+                4096,
+                4013,
+                4010
+              ],
+              "elapsed_sec": 2.72
+            },
+            "142": {
+              "logical_2q": 1593,
+              "dep_med": 7294.0,
+              "cz_med": 4021.0,
+              "dep_seeds": [
+                7630,
+                7167,
+                7294,
+                7255,
+                7316
+              ],
+              "cz_seeds": [
+                4158,
+                3976,
+                4021,
+                4021,
+                4112
+              ],
+              "elapsed_sec": 2.71
+            },
+            "242": {
+              "logical_2q": 1660,
+              "dep_med": 7747.0,
+              "cz_med": 4249.0,
+              "dep_seeds": [
+                7476,
+                7503,
+                7832,
+                7747,
+                7864
+              ],
+              "cz_seeds": [
+                4084,
+                4249,
+                4280,
+                4153,
+                4358
+              ],
+              "elapsed_sec": 2.72
+            },
+            "342": {
+              "logical_2q": 1557,
+              "dep_med": 7171.0,
+              "cz_med": 3852.0,
+              "dep_seeds": [
+                7171,
+                7218,
+                7140,
+                7222,
+                7165
+              ],
+              "cz_seeds": [
+                3899,
+                3877,
+                3852,
+                3758,
+                3792
+              ],
+              "elapsed_sec": 2.6
+            },
+            "442": {
+              "logical_2q": 1539,
+              "dep_med": 7190.0,
+              "cz_med": 3887.0,
+              "dep_seeds": [
+                6914,
+                7165,
+                7369,
+                7190,
+                7206
+              ],
+              "cz_seeds": [
+                3822,
+                3887,
+                4035,
+                3902,
+                3856
+              ],
+              "elapsed_sec": 2.53
+            }
+          }
+        },
+        "RSD-5Class (Best-5)": {
+          "n_base_seeds": 5,
+          "logical_2q_mean": 1603.2,
+          "dep_med_mean": 7458.8,
+          "cz_med_mean": 4095.4,
+          "per_seed": {
+            "42": {
+              "logical_2q": 1556,
+              "dep_med": 7157.0,
+              "cz_med": 4014.0,
+              "dep_seeds": [
+                7018,
+                7157,
+                7197,
+                7298,
+                7042
+              ],
+              "cz_seeds": [
+                3975,
+                3859,
+                4014,
+                4028,
+                4029
+              ],
+              "elapsed_sec": 2.57
+            },
+            "142": {
+              "logical_2q": 1561,
+              "dep_med": 7356.0,
+              "cz_med": 3990.0,
+              "dep_seeds": [
+                7436,
+                7299,
+                7456,
+                7044,
+                7356
+              ],
+              "cz_seeds": [
+                4034,
+                4034,
+                3932,
+                3786,
+                3990
+              ],
+              "elapsed_sec": 2.73
+            },
+            "242": {
+              "logical_2q": 1599,
+              "dep_med": 7441.0,
+              "cz_med": 3991.0,
+              "dep_seeds": [
+                7475,
+                7382,
+                7611,
+                7341,
+                7441
+              ],
+              "cz_seeds": [
+                3983,
+                3996,
+                4185,
+                3948,
+                3991
+              ],
+              "elapsed_sec": 2.74
+            },
+            "342": {
+              "logical_2q": 1766,
+              "dep_med": 8348.0,
+              "cz_med": 4630.0,
+              "dep_seeds": [
+                8322,
+                8518,
+                8348,
+                8334,
+                8402
+              ],
+              "cz_seeds": [
+                4630,
+                4676,
+                4622,
+                4659,
+                4611
+              ],
+              "elapsed_sec": 2.97
+            },
+            "442": {
+              "logical_2q": 1534,
+              "dep_med": 6992.0,
+              "cz_med": 3852.0,
+              "dep_seeds": [
+                7003,
+                6920,
+                6992,
+                7297,
+                6940
+              ],
+              "cz_seeds": [
+                3852,
+                3778,
+                3904,
+                3961,
+                3823
+              ],
+              "elapsed_sec": 2.8
+            }
+          }
+        },
+        "HFCS (Span-2 Local)": {
+          "n_base_seeds": 1,
+          "logical_2q_mean": 1766.0,
+          "dep_med_mean": 8348.0,
+          "cz_med_mean": 4630.0,
+          "per_seed": {
+            "42": {
+              "logical_2q": 1766,
+              "dep_med": 8348.0,
+              "cz_med": 4630.0,
+              "dep_seeds": [
+                8322,
+                8518,
+                8348,
+                8334,
+                8402
+              ],
+              "cz_seeds": [
+                4630,
+                4676,
+                4622,
+                4659,
+                4611
+              ],
+              "elapsed_sec": 2.86
+            }
+          }
+        },
+        "HFCS (Default)": {
+          "n_base_seeds": 5,
+          "logical_2q_mean": 1695.6,
+          "dep_med_mean": 7988.0,
+          "cz_med_mean": 4411.8,
+          "per_seed": {
+            "42": {
+              "logical_2q": 1558,
+              "dep_med": 7364.0,
+              "cz_med": 4030.0,
+              "dep_seeds": [
+                7327,
+                7515,
+                7364,
+                7216,
+                7503
+              ],
+              "cz_seeds": [
+                4030,
+                4180,
+                3930,
+                3914,
+                4145
+              ],
+              "elapsed_sec": 2.69
+            },
+            "142": {
+              "logical_2q": 1766,
+              "dep_med": 8348.0,
+              "cz_med": 4630.0,
+              "dep_seeds": [
+                8322,
+                8518,
+                8348,
+                8334,
+                8402
+              ],
+              "cz_seeds": [
+                4630,
+                4676,
+                4622,
+                4659,
+                4611
+              ],
+              "elapsed_sec": 2.9
+            },
+            "242": {
+              "logical_2q": 1766,
+              "dep_med": 8348.0,
+              "cz_med": 4630.0,
+              "dep_seeds": [
+                8322,
+                8518,
+                8348,
+                8334,
+                8402
+              ],
+              "cz_seeds": [
+                4630,
+                4676,
+                4622,
+                4659,
+                4611
+              ],
+              "elapsed_sec": 2.64
+            },
+            "342": {
+              "logical_2q": 1766,
+              "dep_med": 8348.0,
+              "cz_med": 4630.0,
+              "dep_seeds": [
+                8322,
+                8518,
+                8348,
+                8334,
+                8402
+              ],
+              "cz_seeds": [
+                4630,
+                4676,
+                4622,
+                4659,
+                4611
+              ],
+              "elapsed_sec": 2.6
+            },
+            "442": {
+              "logical_2q": 1622,
+              "dep_med": 7532.0,
+              "cz_med": 4139.0,
+              "dep_seeds": [
+                7521,
+                7355,
+                7580,
+                7710,
+                7532
+              ],
+              "cz_seeds": [
+                4249,
+                4139,
+                4104,
+                4069,
+                4221
+              ],
+              "elapsed_sec": 2.42
+            }
+          }
+        },
+        "HFCS (No-S_CNOT)": {
+          "n_base_seeds": 5,
+          "logical_2q_mean": 1718.2,
+          "dep_med_mean": 8066.8,
+          "cz_med_mean": 4472.2,
+          "per_seed": {
+            "42": {
+              "logical_2q": 1766,
+              "dep_med": 8348.0,
+              "cz_med": 4630.0,
+              "dep_seeds": [
+                8322,
+                8518,
+                8348,
+                8334,
+                8402
+              ],
+              "cz_seeds": [
+                4630,
+                4676,
+                4622,
+                4659,
+                4611
+              ],
+              "elapsed_sec": 1.69
+            },
+            "142": {
+              "logical_2q": 1527,
+              "dep_med": 6942.0,
+              "cz_med": 3841.0,
+              "dep_seeds": [
+                6775,
+                6992,
+                7034,
+                6723,
+                6942
+              ],
+              "cz_seeds": [
+                3817,
+                3830,
+                3890,
+                3841,
+                3875
+              ],
+              "elapsed_sec": 1.24
+            },
+            "242": {
+              "logical_2q": 1766,
+              "dep_med": 8348.0,
+              "cz_med": 4630.0,
+              "dep_seeds": [
+                8322,
+                8518,
+                8348,
+                8334,
+                8402
+              ],
+              "cz_seeds": [
+                4630,
+                4676,
+                4622,
+                4659,
+                4611
+              ],
+              "elapsed_sec": 1.3
+            },
+            "342": {
+              "logical_2q": 1766,
+              "dep_med": 8348.0,
+              "cz_med": 4630.0,
+              "dep_seeds": [
+                8322,
+                8518,
+                8348,
+                8334,
+                8402
+              ],
+              "cz_seeds": [
+                4630,
+                4676,
+                4622,
+                4659,
+                4611
+              ],
+              "elapsed_sec": 1.29
+            },
+            "442": {
+              "logical_2q": 1766,
+              "dep_med": 8348.0,
+              "cz_med": 4630.0,
+              "dep_seeds": [
+                8322,
+                8518,
+                8348,
+                8334,
+                8402
+              ],
+              "cz_seeds": [
+                4630,
+                4676,
+                4622,
+                4659,
+                4611
+              ],
+              "elapsed_sec": 1.37
+            }
+          }
+        }
+      }
+    },
+    {
+      "molecule": "LiH_10q",
+      "n_qubits": 10,
+      "methods": {
+        "Jordan-Wigner": {
+          "n_base_seeds": 1,
+          "logical_2q_mean": 2500.0,
+          "dep_med_mean": 13199.0,
+          "cz_med_mean": 7661.0,
+          "per_seed": {
+            "42": {
+              "logical_2q": 2500,
+              "dep_med": 13199.0,
+              "cz_med": 7661.0,
+              "dep_seeds": [
+                13376,
+                13064,
+                13132,
+                13199,
+                13210
+              ],
+              "cz_seeds": [
+                7661,
+                7705,
+                7284,
+                7662,
+                7564
+              ],
+              "elapsed_sec": 4.0
+            }
+          }
+        },
+        "JW-Fiedler": {
+          "n_base_seeds": 1,
+          "logical_2q_mean": 2530.0,
+          "dep_med_mean": 13276.0,
+          "cz_med_mean": 7429.0,
+          "per_seed": {
+            "42": {
+              "logical_2q": 2530,
+              "dep_med": 13276.0,
+              "cz_med": 7429.0,
+              "dep_seeds": [
+                13262,
+                13362,
+                13127,
+                13295,
+                13276
+              ],
+              "cz_seeds": [
+                7522,
+                7388,
+                7330,
+                7429,
+                7587
+              ],
+              "elapsed_sec": 3.88
+            }
+          }
+        },
+        "Bravyi-Kitaev": {
+          "n_base_seeds": 1,
+          "logical_2q_mean": 2458.0,
+          "dep_med_mean": 13019.0,
+          "cz_med_mean": 7221.0,
+          "per_seed": {
+            "42": {
+              "logical_2q": 2458,
+              "dep_med": 13019.0,
+              "cz_med": 7221.0,
+              "dep_seeds": [
+                12653,
+                13110,
+                12956,
+                13019,
+                13535
+              ],
+              "cz_seeds": [
+                7042,
+                7243,
+                7221,
+                7033,
+                7328
+              ],
+              "elapsed_sec": 3.84
+            }
+          }
+        },
+        "JKMN-Sibling": {
+          "n_base_seeds": 1,
+          "logical_2q_mean": 3029.0,
+          "dep_med_mean": 16851.0,
+          "cz_med_mean": 10191.0,
+          "per_seed": {
+            "42": {
+              "logical_2q": 3029,
+              "dep_med": 16851.0,
+              "cz_med": 10191.0,
+              "dep_seeds": [
+                16692,
+                16863,
+                16568,
+                17111,
+                16851
+              ],
+              "cz_seeds": [
+                10091,
+                9970,
+                10518,
+                10432,
+                10191
+              ],
+              "elapsed_sec": 5.44
+            }
+          }
+        },
+        "Bonsai-HH (BFS)": {
+          "n_base_seeds": 1,
+          "logical_2q_mean": 2857.0,
+          "dep_med_mean": 15266.0,
+          "cz_med_mean": 9092.0,
+          "per_seed": {
+            "42": {
+              "logical_2q": 2857,
+              "dep_med": 15266.0,
+              "cz_med": 9092.0,
+              "dep_seeds": [
+                15591,
+                15393,
+                15060,
+                15266,
+                15105
+              ],
+              "cz_seeds": [
+                9263,
+                9057,
+                9247,
+                9092,
+                8870
+              ],
+              "elapsed_sec": 5.1
+            }
+          }
+        },
+        "HATT (Official)": {
+          "n_base_seeds": 1,
+          "logical_2q_mean": 2697.0,
+          "dep_med_mean": 14248.0,
+          "cz_med_mean": 8288.0,
+          "per_seed": {
+            "42": {
+              "logical_2q": 2697,
+              "dep_med": 14248.0,
+              "cz_med": 8288.0,
+              "dep_seeds": [
+                14318,
+                14478,
+                14204,
+                14248,
+                14009
+              ],
+              "cz_seeds": [
+                8391,
+                8355,
+                8211,
+                8187,
+                8288
+              ],
+              "elapsed_sec": 4.24
+            }
+          }
+        },
+        "HATT-Weighted": {
+          "n_base_seeds": 1,
+          "logical_2q_mean": 2485.0,
+          "dep_med_mean": 12922.0,
+          "cz_med_mean": 7243.0,
+          "per_seed": {
+            "42": {
+              "logical_2q": 2485,
+              "dep_med": 12922.0,
+              "cz_med": 7243.0,
+              "dep_seeds": [
+                12953,
+                12807,
+                12906,
+                13029,
+                12922
+              ],
+              "cz_seeds": [
+                7243,
+                7045,
+                7306,
+                7277,
+                7226
+              ],
+              "elapsed_sec": 4.48
+            }
+          }
+        },
+        "Yu-SA (Unr. 9-Class)": {
+          "n_base_seeds": 5,
+          "logical_2q_mean": 2477.2,
+          "dep_med_mean": 12842.4,
+          "cz_med_mean": 7540.0,
+          "per_seed": {
+            "42": {
+              "logical_2q": 2574,
+              "dep_med": 13505.0,
+              "cz_med": 8020.0,
+              "dep_seeds": [
+                13533,
+                13405,
+                13505,
+                13206,
+                13537
+              ],
+              "cz_seeds": [
+                7928,
+                8246,
+                8020,
+                7986,
+                8216
+              ],
+              "elapsed_sec": 4.24
+            },
+            "142": {
+              "logical_2q": 2307,
+              "dep_med": 11962.0,
+              "cz_med": 6705.0,
+              "dep_seeds": [
+                11703,
+                12029,
+                11965,
+                11722,
+                11962
+              ],
+              "cz_seeds": [
+                6610,
+                6771,
+                6705,
+                6630,
+                6744
+              ],
+              "elapsed_sec": 4.08
+            },
+            "242": {
+              "logical_2q": 2718,
+              "dep_med": 13887.0,
+              "cz_med": 8544.0,
+              "dep_seeds": [
+                13857,
+                14286,
+                13887,
+                13833,
+                13914
+              ],
+              "cz_seeds": [
+                8544,
+                8686,
+                8402,
+                8288,
+                8581
+              ],
+              "elapsed_sec": 5.0
+            },
+            "342": {
+              "logical_2q": 2393,
+              "dep_med": 12170.0,
+              "cz_med": 6996.0,
+              "dep_seeds": [
+                11875,
+                12255,
+                12170,
+                12273,
+                12064
+              ],
+              "cz_seeds": [
+                7079,
+                7133,
+                6953,
+                6935,
+                6996
+              ],
+              "elapsed_sec": 4.0
+            },
+            "442": {
+              "logical_2q": 2394,
+              "dep_med": 12688.0,
+              "cz_med": 7435.0,
+              "dep_seeds": [
+                12839,
+                12796,
+                12453,
+                12561,
+                12688
+              ],
+              "cz_seeds": [
+                7435,
+                7291,
+                7401,
+                7529,
+                7512
+              ],
+              "elapsed_sec": 4.16
+            }
+          }
+        },
+        "Yu-SA (5-Class)": {
+          "n_base_seeds": 5,
+          "logical_2q_mean": 2422.4,
+          "dep_med_mean": 12772.0,
+          "cz_med_mean": 7390.8,
+          "per_seed": {
+            "42": {
+              "logical_2q": 2442,
+              "dep_med": 12828.0,
+              "cz_med": 7379.0,
+              "dep_seeds": [
+                12828,
+                12955,
+                12984,
+                12627,
+                12696
+              ],
+              "cz_seeds": [
+                7677,
+                7353,
+                7308,
+                7379,
+                7406
+              ],
+              "elapsed_sec": 4.41
+            },
+            "142": {
+              "logical_2q": 2444,
+              "dep_med": 13315.0,
+              "cz_med": 7765.0,
+              "dep_seeds": [
+                13398,
+                13056,
+                13458,
+                13315,
+                13140
+              ],
+              "cz_seeds": [
+                7643,
+                7872,
+                7765,
+                7734,
+                8018
+              ],
+              "elapsed_sec": 4.45
+            },
+            "242": {
+              "logical_2q": 2453,
+              "dep_med": 12875.0,
+              "cz_med": 7556.0,
+              "dep_seeds": [
+                12875,
+                12817,
+                12956,
+                12723,
+                12876
+              ],
+              "cz_seeds": [
+                7679,
+                7729,
+                7475,
+                7398,
+                7556
+              ],
+              "elapsed_sec": 4.44
+            },
+            "342": {
+              "logical_2q": 2368,
+              "dep_med": 12394.0,
+              "cz_med": 7138.0,
+              "dep_seeds": [
+                12746,
+                12581,
+                12286,
+                12394,
+                12393
+              ],
+              "cz_seeds": [
+                7244,
+                7138,
+                7063,
+                7145,
+                7106
+              ],
+              "elapsed_sec": 3.53
+            },
+            "442": {
+              "logical_2q": 2405,
+              "dep_med": 12448.0,
+              "cz_med": 7116.0,
+              "dep_seeds": [
+                12363,
+                12555,
+                12379,
+                12669,
+                12448
+              ],
+              "cz_seeds": [
+                7182,
+                7173,
+                7104,
+                7036,
+                7116
+              ],
+              "elapsed_sec": 3.18
+            }
+          }
+        },
+        "SA-5Class (L)": {
+          "n_base_seeds": 5,
+          "logical_2q_mean": 2326.2,
+          "dep_med_mean": 11975.0,
+          "cz_med_mean": 6857.6,
+          "per_seed": {
+            "42": {
+              "logical_2q": 2322,
+              "dep_med": 12078.0,
+              "cz_med": 6814.0,
+              "dep_seeds": [
+                11732,
+                12282,
+                11703,
+                12216,
+                12078
+              ],
+              "cz_seeds": [
+                6680,
+                6922,
+                6814,
+                6928,
+                6713
+              ],
+              "elapsed_sec": 3.63
+            },
+            "142": {
+              "logical_2q": 2309,
+              "dep_med": 11814.0,
+              "cz_med": 6703.0,
+              "dep_seeds": [
+                11814,
+                11933,
+                11908,
+                11710,
+                11664
+              ],
+              "cz_seeds": [
+                6939,
+                6703,
+                6656,
+                6810,
+                6496
+              ],
+              "elapsed_sec": 4.08
+            },
+            "242": {
+              "logical_2q": 2312,
+              "dep_med": 12001.0,
+              "cz_med": 6843.0,
+              "dep_seeds": [
+                11871,
+                11849,
+                12063,
+                12159,
+                12001
+              ],
+              "cz_seeds": [
+                6534,
+                6955,
+                6803,
+                6875,
+                6843
+              ],
+              "elapsed_sec": 4.04
+            },
+            "342": {
+              "logical_2q": 2321,
+              "dep_med": 12010.0,
+              "cz_med": 6955.0,
+              "dep_seeds": [
+                12048,
+                12002,
+                12010,
+                11648,
+                12201
+              ],
+              "cz_seeds": [
+                6955,
+                6843,
+                7083,
+                6617,
+                6956
+              ],
+              "elapsed_sec": 4.11
+            },
+            "442": {
+              "logical_2q": 2367,
+              "dep_med": 11972.0,
+              "cz_med": 6973.0,
+              "dep_seeds": [
+                11972,
+                12133,
+                11963,
+                12461,
+                11782
+              ],
+              "cz_seeds": [
+                6905,
+                7033,
+                6962,
+                6977,
+                6973
+              ],
+              "elapsed_sec": 3.41
+            }
+          }
+        },
+        "RSD-5Class (Best-5)": {
+          "n_base_seeds": 5,
+          "logical_2q_mean": 2272.8,
+          "dep_med_mean": 11733.6,
+          "cz_med_mean": 6789.4,
+          "per_seed": {
+            "42": {
+              "logical_2q": 2268,
+              "dep_med": 11771.0,
+              "cz_med": 6920.0,
+              "dep_seeds": [
+                11996,
+                11658,
+                12055,
+                11762,
+                11771
+              ],
+              "cz_seeds": [
+                7032,
+                6961,
+                6743,
+                6771,
+                6920
+              ],
+              "elapsed_sec": 3.45
+            },
+            "142": {
+              "logical_2q": 2259,
+              "dep_med": 11740.0,
+              "cz_med": 6665.0,
+              "dep_seeds": [
+                11675,
+                11825,
+                11740,
+                11745,
+                11700
+              ],
+              "cz_seeds": [
+                6644,
+                6831,
+                6467,
+                6665,
+                6780
+              ],
+              "elapsed_sec": 3.66
+            },
+            "242": {
+              "logical_2q": 2296,
+              "dep_med": 11803.0,
+              "cz_med": 6834.0,
+              "dep_seeds": [
+                11631,
+                11803,
+                11864,
+                11975,
+                11648
+              ],
+              "cz_seeds": [
+                6834,
+                6850,
+                6738,
+                6920,
+                6787
+              ],
+              "elapsed_sec": 3.83
+            },
+            "342": {
+              "logical_2q": 2261,
+              "dep_med": 11771.0,
+              "cz_med": 6793.0,
+              "dep_seeds": [
+                11525,
+                11589,
+                11800,
+                11794,
+                11771
+              ],
+              "cz_seeds": [
+                6797,
+                6579,
+                6623,
+                6867,
+                6793
+              ],
+              "elapsed_sec": 4.14
+            },
+            "442": {
+              "logical_2q": 2280,
+              "dep_med": 11583.0,
+              "cz_med": 6735.0,
+              "dep_seeds": [
+                11583,
+                11538,
+                11561,
+                11801,
+                11704
+              ],
+              "cz_seeds": [
+                6735,
+                6808,
+                6593,
+                6661,
+                6885
+              ],
+              "elapsed_sec": 4.03
+            }
+          }
+        },
+        "HFCS (Span-2 Local)": {
+          "n_base_seeds": 1,
+          "logical_2q_mean": 2439.0,
+          "dep_med_mean": 12950.0,
+          "cz_med_mean": 7360.0,
+          "per_seed": {
+            "42": {
+              "logical_2q": 2439,
+              "dep_med": 12950.0,
+              "cz_med": 7360.0,
+              "dep_seeds": [
+                13137,
+                12765,
+                13277,
+                12950,
+                12764
+              ],
+              "cz_seeds": [
+                7563,
+                7303,
+                7481,
+                7360,
+                7225
+              ],
+              "elapsed_sec": 4.47
+            }
+          }
+        },
+        "HFCS (Default)": {
+          "n_base_seeds": 5,
+          "logical_2q_mean": 2295.0,
+          "dep_med_mean": 11809.0,
+          "cz_med_mean": 6770.6,
+          "per_seed": {
+            "42": {
+              "logical_2q": 2261,
+              "dep_med": 11771.0,
+              "cz_med": 6793.0,
+              "dep_seeds": [
+                11525,
+                11589,
+                11800,
+                11794,
+                11771
+              ],
+              "cz_seeds": [
+                6797,
+                6579,
+                6623,
+                6867,
+                6793
+              ],
+              "elapsed_sec": 4.0
+            },
+            "142": {
+              "logical_2q": 2306,
+              "dep_med": 11959.0,
+              "cz_med": 6856.0,
+              "dep_seeds": [
+                12014,
+                11959,
+                11806,
+                11786,
+                11976
+              ],
+              "cz_seeds": [
+                6856,
+                6851,
+                6919,
+                6814,
+                6991
+              ],
+              "elapsed_sec": 3.88
+            },
+            "242": {
+              "logical_2q": 2294,
+              "dep_med": 11765.0,
+              "cz_med": 6765.0,
+              "dep_seeds": [
+                11765,
+                11887,
+                11938,
+                11755,
+                11676
+              ],
+              "cz_seeds": [
+                6817,
+                6896,
+                6663,
+                6765,
+                6588
+              ],
+              "elapsed_sec": 3.54
+            },
+            "342": {
+              "logical_2q": 2305,
+              "dep_med": 11785.0,
+              "cz_med": 6733.0,
+              "dep_seeds": [
+                11816,
+                11854,
+                11632,
+                11651,
+                11785
+              ],
+              "cz_seeds": [
+                6757,
+                6733,
+                6639,
+                6514,
+                6759
+              ],
+              "elapsed_sec": 3.82
+            },
+            "442": {
+              "logical_2q": 2309,
+              "dep_med": 11765.0,
+              "cz_med": 6706.0,
+              "dep_seeds": [
+                11765,
+                11348,
+                11785,
+                11709,
+                11906
+              ],
+              "cz_seeds": [
+                6767,
+                6648,
+                6812,
+                6706,
+                6683
+              ],
+              "elapsed_sec": 3.8
+            }
+          }
+        },
+        "HFCS (No-S_CNOT)": {
+          "n_base_seeds": 5,
+          "logical_2q_mean": 2284.0,
+          "dep_med_mean": 11832.2,
+          "cz_med_mean": 6801.2,
+          "per_seed": {
+            "42": {
+              "logical_2q": 2261,
+              "dep_med": 11771.0,
+              "cz_med": 6793.0,
+              "dep_seeds": [
+                11525,
+                11589,
+                11800,
+                11794,
+                11771
+              ],
+              "cz_seeds": [
+                6797,
+                6579,
+                6623,
+                6867,
+                6793
+              ],
+              "elapsed_sec": 1.8
+            },
+            "142": {
+              "logical_2q": 2306,
+              "dep_med": 11959.0,
+              "cz_med": 6856.0,
+              "dep_seeds": [
+                12014,
+                11959,
+                11806,
+                11786,
+                11976
+              ],
+              "cz_seeds": [
+                6856,
+                6851,
+                6919,
+                6814,
+                6991
+              ],
+              "elapsed_sec": 1.79
+            },
+            "242": {
+              "logical_2q": 2303,
+              "dep_med": 12042.0,
+              "cz_med": 6955.0,
+              "dep_seeds": [
+                11771,
+                12042,
+                12152,
+                11993,
+                12066
+              ],
+              "cz_seeds": [
+                6963,
+                6816,
+                6864,
+                6955,
+                6984
+              ],
+              "elapsed_sec": 1.92
+            },
+            "342": {
+              "logical_2q": 2259,
+              "dep_med": 11740.0,
+              "cz_med": 6665.0,
+              "dep_seeds": [
+                11675,
+                11825,
+                11740,
+                11745,
+                11700
+              ],
+              "cz_seeds": [
+                6644,
+                6831,
+                6467,
+                6665,
+                6780
+              ],
+              "elapsed_sec": 1.83
+            },
+            "442": {
+              "logical_2q": 2291,
+              "dep_med": 11649.0,
+              "cz_med": 6737.0,
+              "dep_seeds": [
+                11657,
+                11649,
+                11636,
+                11459,
+                11652
+              ],
+              "cz_seeds": [
+                6730,
+                6870,
+                6672,
+                6800,
+                6737
+              ],
+              "elapsed_sec": 1.92
+            }
+          }
+        }
+      }
+    },
+    {
+      "molecule": "H2O_12q",
+      "n_qubits": 12,
+      "methods": {
+        "Jordan-Wigner": {
+          "n_base_seeds": 1,
+          "logical_2q_mean": 2469.0,
+          "dep_med_mean": 17777.0,
+          "cz_med_mean": 11619.0,
+          "per_seed": {
+            "42": {
+              "logical_2q": 2469,
+              "dep_med": 17777.0,
+              "cz_med": 11619.0,
+              "dep_seeds": [
+                16840,
+                17777,
+                18257,
+                16667,
+                18233
+              ],
+              "cz_seeds": [
+                11344,
+                11619,
+                11918,
+                10895,
+                11836
+              ],
+              "elapsed_sec": 4.25
+            }
+          }
+        },
+        "JW-Fiedler": {
+          "n_base_seeds": 1,
+          "logical_2q_mean": 2113.0,
+          "dep_med_mean": 13054.0,
+          "cz_med_mean": 8118.0,
+          "per_seed": {
+            "42": {
+              "logical_2q": 2113,
+              "dep_med": 13054.0,
+              "cz_med": 8118.0,
+              "dep_seeds": [
+                13479,
+                13252,
+                13054,
+                12932,
+                12780
+              ],
+              "cz_seeds": [
+                8530,
+                8100,
+                8118,
+                8315,
+                8011
+              ],
+              "elapsed_sec": 3.59
+            }
+          }
+        },
+        "Bravyi-Kitaev": {
+          "n_base_seeds": 1,
+          "logical_2q_mean": 2547.0,
+          "dep_med_mean": 17352.0,
+          "cz_med_mean": 11417.0,
+          "per_seed": {
+            "42": {
+              "logical_2q": 2547,
+              "dep_med": 17352.0,
+              "cz_med": 11417.0,
+              "dep_seeds": [
+                17352,
+                18405,
+                16804,
+                17209,
+                18101
+              ],
+              "cz_seeds": [
+                11664,
+                12186,
+                10891,
+                11289,
+                11417
+              ],
+              "elapsed_sec": 4.36
+            }
+          }
+        },
+        "JKMN-Sibling": {
+          "n_base_seeds": 1,
+          "logical_2q_mean": 2753.0,
+          "dep_med_mean": 17693.0,
+          "cz_med_mean": 12522.0,
+          "per_seed": {
+            "42": {
+              "logical_2q": 2753,
+              "dep_med": 17693.0,
+              "cz_med": 12522.0,
+              "dep_seeds": [
+                19556,
+                17624,
+                19905,
+                17693,
+                17418
+              ],
+              "cz_seeds": [
+                13975,
+                12522,
+                14197,
+                11778,
+                11617
+              ],
+              "elapsed_sec": 4.88
+            }
+          }
+        },
+        "Bonsai-HH (BFS)": {
+          "n_base_seeds": 1,
+          "logical_2q_mean": 2490.0,
+          "dep_med_mean": 16271.0,
+          "cz_med_mean": 10780.0,
+          "per_seed": {
+            "42": {
+              "logical_2q": 2490,
+              "dep_med": 16271.0,
+              "cz_med": 10780.0,
+              "dep_seeds": [
+                15943,
+                16032,
+                16271,
+                16334,
+                16426
+              ],
+              "cz_seeds": [
+                10340,
+                10816,
+                10583,
+                10780,
+                11293
+              ],
+              "elapsed_sec": 4.46
+            }
+          }
+        },
+        "HATT (Official)": {
+          "n_base_seeds": 1,
+          "logical_2q_mean": 2060.0,
+          "dep_med_mean": 12458.0,
+          "cz_med_mean": 7896.0,
+          "per_seed": {
+            "42": {
+              "logical_2q": 2060,
+              "dep_med": 12458.0,
+              "cz_med": 7896.0,
+              "dep_seeds": [
+                12381,
+                12458,
+                12763,
+                12680,
+                12450
+              ],
+              "cz_seeds": [
+                8062,
+                7850,
+                7896,
+                8404,
+                7744
+              ],
+              "elapsed_sec": 3.81
+            }
+          }
+        },
+        "HATT-Weighted": {
+          "n_base_seeds": 1,
+          "logical_2q_mean": 1745.0,
+          "dep_med_mean": 10163.0,
+          "cz_med_mean": 6242.0,
+          "per_seed": {
+            "42": {
+              "logical_2q": 1745,
+              "dep_med": 10163.0,
+              "cz_med": 6242.0,
+              "dep_seeds": [
+                10163,
+                10338,
+                10084,
+                10627,
+                9945
+              ],
+              "cz_seeds": [
+                6392,
+                6242,
+                6172,
+                6528,
+                6021
+              ],
+              "elapsed_sec": 3.24
+            }
+          }
+        },
+        "Yu-SA (Unr. 9-Class)": {
+          "n_base_seeds": 5,
+          "logical_2q_mean": 1913.6,
+          "dep_med_mean": 11570.4,
+          "cz_med_mean": 7195.6,
+          "per_seed": {
+            "42": {
+              "logical_2q": 1826,
+              "dep_med": 10966.0,
+              "cz_med": 6737.0,
+              "dep_seeds": [
+                10936,
+                11324,
+                10966,
+                10933,
+                11336
+              ],
+              "cz_seeds": [
+                6737,
+                7060,
+                6552,
+                6638,
+                7182
+              ],
+              "elapsed_sec": 2.76
+            },
+            "142": {
+              "logical_2q": 2249,
+              "dep_med": 13628.0,
+              "cz_med": 8985.0,
+              "dep_seeds": [
+                13628,
+                13570,
+                13853,
+                13788,
+                13176
+              ],
+              "cz_seeds": [
+                9050,
+                8470,
+                9370,
+                8985,
+                8517
+              ],
+              "elapsed_sec": 3.47
+            },
+            "242": {
+              "logical_2q": 1831,
+              "dep_med": 11086.0,
+              "cz_med": 6752.0,
+              "dep_seeds": [
+                11099,
+                11086,
+                10759,
+                10965,
+                11661
+              ],
+              "cz_seeds": [
+                6614,
+                6789,
+                6523,
+                6752,
+                7267
+              ],
+              "elapsed_sec": 2.88
+            },
+            "342": {
+              "logical_2q": 1831,
+              "dep_med": 11086.0,
+              "cz_med": 6752.0,
+              "dep_seeds": [
+                11099,
+                11086,
+                10759,
+                10965,
+                11661
+              ],
+              "cz_seeds": [
+                6614,
+                6789,
+                6523,
+                6752,
+                7267
+              ],
+              "elapsed_sec": 3.14
+            },
+            "442": {
+              "logical_2q": 1831,
+              "dep_med": 11086.0,
+              "cz_med": 6752.0,
+              "dep_seeds": [
+                11099,
+                11086,
+                10759,
+                10965,
+                11661
+              ],
+              "cz_seeds": [
+                6614,
+                6789,
+                6523,
+                6752,
+                7267
+              ],
+              "elapsed_sec": 3.08
+            }
+          }
+        },
+        "Yu-SA (5-Class)": {
+          "n_base_seeds": 5,
+          "logical_2q_mean": 2158.0,
+          "dep_med_mean": 13212.6,
+          "cz_med_mean": 8339.8,
+          "per_seed": {
+            "42": {
+              "logical_2q": 2035,
+              "dep_med": 12246.0,
+              "cz_med": 7515.0,
+              "dep_seeds": [
+                12337,
+                12070,
+                12246,
+                11940,
+                12689
+              ],
+              "cz_seeds": [
+                7515,
+                7454,
+                7682,
+                7455,
+                8265
+              ],
+              "elapsed_sec": 2.82
+            },
+            "142": {
+              "logical_2q": 2253,
+              "dep_med": 13833.0,
+              "cz_med": 9033.0,
+              "dep_seeds": [
+                13777,
+                13833,
+                14283,
+                13867,
+                13654
+              ],
+              "cz_seeds": [
+                9041,
+                8756,
+                9082,
+                9033,
+                8703
+              ],
+              "elapsed_sec": 2.73
+            },
+            "242": {
+              "logical_2q": 2280,
+              "dep_med": 14211.0,
+              "cz_med": 9106.0,
+              "dep_seeds": [
+                14089,
+                14211,
+                14575,
+                14300,
+                14171
+              ],
+              "cz_seeds": [
+                9133,
+                8992,
+                9376,
+                9106,
+                8934
+              ],
+              "elapsed_sec": 3.19
+            },
+            "342": {
+              "logical_2q": 2118,
+              "dep_med": 12925.0,
+              "cz_med": 7897.0,
+              "dep_seeds": [
+                12634,
+                12916,
+                12925,
+                13007,
+                13045
+              ],
+              "cz_seeds": [
+                7783,
+                7896,
+                7897,
+                8002,
+                8154
+              ],
+              "elapsed_sec": 3.02
+            },
+            "442": {
+              "logical_2q": 2104,
+              "dep_med": 12848.0,
+              "cz_med": 8148.0,
+              "dep_seeds": [
+                13290,
+                12420,
+                12848,
+                12780,
+                13166
+              ],
+              "cz_seeds": [
+                8518,
+                8027,
+                8148,
+                7824,
+                8215
+              ],
+              "elapsed_sec": 2.96
+            }
+          }
+        },
+        "SA-5Class (L)": {
+          "n_base_seeds": 5,
+          "logical_2q_mean": 1952.8,
+          "dep_med_mean": 11606.6,
+          "cz_med_mean": 7294.4,
+          "per_seed": {
+            "42": {
+              "logical_2q": 2039,
+              "dep_med": 12460.0,
+              "cz_med": 7758.0,
+              "dep_seeds": [
+                12327,
+                12147,
+                13015,
+                12460,
+                12898
+              ],
+              "cz_seeds": [
+                7437,
+                7758,
+                8457,
+                7550,
+                8132
+              ],
+              "elapsed_sec": 3.36
+            },
+            "142": {
+              "logical_2q": 1886,
+              "dep_med": 10905.0,
+              "cz_med": 6871.0,
+              "dep_seeds": [
+                10905,
+                10943,
+                10796,
+                11533,
+                10557
+              ],
+              "cz_seeds": [
+                6698,
+                6871,
+                7109,
+                7800,
+                6756
+              ],
+              "elapsed_sec": 3.35
+            },
+            "242": {
+              "logical_2q": 1864,
+              "dep_med": 10989.0,
+              "cz_med": 7079.0,
+              "dep_seeds": [
+                10989,
+                10625,
+                11724,
+                11111,
+                10616
+              ],
+              "cz_seeds": [
+                7079,
+                6728,
+                7561,
+                7197,
+                6647
+              ],
+              "elapsed_sec": 2.93
+            },
+            "342": {
+              "logical_2q": 2085,
+              "dep_med": 12772.0,
+              "cz_med": 7905.0,
+              "dep_seeds": [
+                13305,
+                12480,
+                12772,
+                13224,
+                12600
+              ],
+              "cz_seeds": [
+                8610,
+                7750,
+                7849,
+                8446,
+                7905
+              ],
+              "elapsed_sec": 3.15
+            },
+            "442": {
+              "logical_2q": 1890,
+              "dep_med": 10907.0,
+              "cz_med": 6859.0,
+              "dep_seeds": [
+                10865,
+                11236,
+                10907,
+                11130,
+                10728
+              ],
+              "cz_seeds": [
+                6819,
+                6887,
+                6859,
+                7069,
+                6842
+              ],
+              "elapsed_sec": 3.05
+            }
+          }
+        },
+        "RSD-5Class (Best-5)": {
+          "n_base_seeds": 5,
+          "logical_2q_mean": 1817.0,
+          "dep_med_mean": 10795.0,
+          "cz_med_mean": 7006.6,
+          "per_seed": {
+            "42": {
+              "logical_2q": 1808,
+              "dep_med": 10820.0,
+              "cz_med": 7153.0,
+              "dep_seeds": [
+                10837,
+                10501,
+                11110,
+                10820,
+                10197
+              ],
+              "cz_seeds": [
+                7253,
+                6755,
+                7332,
+                7153,
+                6337
+              ],
+              "elapsed_sec": 3.09
+            },
+            "142": {
+              "logical_2q": 1865,
+              "dep_med": 10803.0,
+              "cz_med": 7113.0,
+              "dep_seeds": [
+                11004,
+                10715,
+                10803,
+                11123,
+                10760
+              ],
+              "cz_seeds": [
+                7337,
+                6503,
+                7167,
+                7047,
+                7113
+              ],
+              "elapsed_sec": 3.09
+            },
+            "242": {
+              "logical_2q": 1842,
+              "dep_med": 11248.0,
+              "cz_med": 7247.0,
+              "dep_seeds": [
+                11248,
+                11372,
+                11063,
+                10585,
+                11436
+              ],
+              "cz_seeds": [
+                7252,
+                7556,
+                7103,
+                6469,
+                7247
+              ],
+              "elapsed_sec": 3.06
+            },
+            "342": {
+              "logical_2q": 1767,
+              "dep_med": 10274.0,
+              "cz_med": 6542.0,
+              "dep_seeds": [
+                9887,
+                10373,
+                10274,
+                10080,
+                10342
+              ],
+              "cz_seeds": [
+                6317,
+                6542,
+                6846,
+                6180,
+                6578
+              ],
+              "elapsed_sec": 3.27
+            },
+            "442": {
+              "logical_2q": 1803,
+              "dep_med": 10830.0,
+              "cz_med": 6978.0,
+              "dep_seeds": [
+                10978,
+                10876,
+                10600,
+                10830,
+                10571
+              ],
+              "cz_seeds": [
+                7314,
+                6941,
+                6880,
+                6978,
+                7316
+              ],
+              "elapsed_sec": 2.78
+            }
+          }
+        },
+        "HFCS (Span-2 Local)": {
+          "n_base_seeds": 1,
+          "logical_2q_mean": 1810.0,
+          "dep_med_mean": 10811.0,
+          "cz_med_mean": 6879.0,
+          "per_seed": {
+            "42": {
+              "logical_2q": 1810,
+              "dep_med": 10811.0,
+              "cz_med": 6879.0,
+              "dep_seeds": [
+                10492,
+                11255,
+                10857,
+                10811,
+                10789
+              ],
+              "cz_seeds": [
+                6415,
+                7033,
+                6879,
+                6724,
+                7073
+              ],
+              "elapsed_sec": 2.83
+            }
+          }
+        },
+        "HFCS (Default)": {
+          "n_base_seeds": 5,
+          "logical_2q_mean": 1797.0,
+          "dep_med_mean": 10615.0,
+          "cz_med_mean": 7027.0,
+          "per_seed": {
+            "42": {
+              "logical_2q": 1797,
+              "dep_med": 10615.0,
+              "cz_med": 7027.0,
+              "dep_seeds": [
+                10615,
+                10537,
+                10410,
+                10979,
+                10735
+              ],
+              "cz_seeds": [
+                7144,
+                6837,
+                7027,
+                7010,
+                7128
+              ],
+              "elapsed_sec": 2.85
+            },
+            "142": {
+              "logical_2q": 1797,
+              "dep_med": 10615.0,
+              "cz_med": 7027.0,
+              "dep_seeds": [
+                10615,
+                10537,
+                10410,
+                10979,
+                10735
+              ],
+              "cz_seeds": [
+                7144,
+                6837,
+                7027,
+                7010,
+                7128
+              ],
+              "elapsed_sec": 2.94
+            },
+            "242": {
+              "logical_2q": 1797,
+              "dep_med": 10615.0,
+              "cz_med": 7027.0,
+              "dep_seeds": [
+                10615,
+                10537,
+                10410,
+                10979,
+                10735
+              ],
+              "cz_seeds": [
+                7144,
+                6837,
+                7027,
+                7010,
+                7128
+              ],
+              "elapsed_sec": 2.91
+            },
+            "342": {
+              "logical_2q": 1797,
+              "dep_med": 10615.0,
+              "cz_med": 7027.0,
+              "dep_seeds": [
+                10615,
+                10537,
+                10410,
+                10979,
+                10735
+              ],
+              "cz_seeds": [
+                7144,
+                6837,
+                7027,
+                7010,
+                7128
+              ],
+              "elapsed_sec": 3.21
+            },
+            "442": {
+              "logical_2q": 1797,
+              "dep_med": 10615.0,
+              "cz_med": 7027.0,
+              "dep_seeds": [
+                10615,
+                10537,
+                10410,
+                10979,
+                10735
+              ],
+              "cz_seeds": [
+                7144,
+                6837,
+                7027,
+                7010,
+                7128
+              ],
+              "elapsed_sec": 3.05
+            }
+          }
+        },
+        "HFCS (No-S_CNOT)": {
+          "n_base_seeds": 5,
+          "logical_2q_mean": 1776.0,
+          "dep_med_mean": 11230.0,
+          "cz_med_mean": 7137.0,
+          "per_seed": {
+            "42": {
+              "logical_2q": 1776,
+              "dep_med": 11230.0,
+              "cz_med": 7137.0,
+              "dep_seeds": [
+                11365,
+                10884,
+                11230,
+                11248,
+                10738
+              ],
+              "cz_seeds": [
+                7314,
+                7105,
+                7314,
+                7137,
+                6825
+              ],
+              "elapsed_sec": 1.61
+            },
+            "142": {
+              "logical_2q": 1776,
+              "dep_med": 11230.0,
+              "cz_med": 7137.0,
+              "dep_seeds": [
+                11365,
+                10884,
+                11230,
+                11248,
+                10738
+              ],
+              "cz_seeds": [
+                7314,
+                7105,
+                7314,
+                7137,
+                6825
+              ],
+              "elapsed_sec": 1.58
+            },
+            "242": {
+              "logical_2q": 1776,
+              "dep_med": 11230.0,
+              "cz_med": 7137.0,
+              "dep_seeds": [
+                11365,
+                10884,
+                11230,
+                11248,
+                10738
+              ],
+              "cz_seeds": [
+                7314,
+                7105,
+                7314,
+                7137,
+                6825
+              ],
+              "elapsed_sec": 1.56
+            },
+            "342": {
+              "logical_2q": 1776,
+              "dep_med": 11230.0,
+              "cz_med": 7137.0,
+              "dep_seeds": [
+                11365,
+                10884,
+                11230,
+                11248,
+                10738
+              ],
+              "cz_seeds": [
+                7314,
+                7105,
+                7314,
+                7137,
+                6825
+              ],
+              "elapsed_sec": 1.6
+            },
+            "442": {
+              "logical_2q": 1776,
+              "dep_med": 11230.0,
+              "cz_med": 7137.0,
+              "dep_seeds": [
+                11365,
+                10884,
+                11230,
+                11248,
+                10738
+              ],
+              "cz_seeds": [
+                7314,
+                7105,
+                7314,
+                7137,
+                6825
+              ],
+              "elapsed_sec": 1.63
+            }
+          }
+        }
+      }
+    },
+    {
+      "molecule": "N2_12q",
+      "n_qubits": 12,
+      "methods": {
+        "Jordan-Wigner": {
+          "n_base_seeds": 1,
+          "logical_2q_mean": 1772.0,
+          "dep_med_mean": 11480.0,
+          "cz_med_mean": 7678.0,
+          "per_seed": {
+            "42": {
+              "logical_2q": 1772,
+              "dep_med": 11480.0,
+              "cz_med": 7678.0,
+              "dep_seeds": [
+                11871,
+                11767,
+                11347,
+                11012,
+                11480
+              ],
+              "cz_seeds": [
+                8090,
+                8286,
+                7557,
+                7346,
+                7678
+              ],
+              "elapsed_sec": 2.87
+            }
+          }
+        },
+        "JW-Fiedler": {
+          "n_base_seeds": 1,
+          "logical_2q_mean": 1787.0,
+          "dep_med_mean": 11627.0,
+          "cz_med_mean": 7873.0,
+          "per_seed": {
+            "42": {
+              "logical_2q": 1787,
+              "dep_med": 11627.0,
+              "cz_med": 7873.0,
+              "dep_seeds": [
+                13009,
+                11627,
+                11186,
+                11508,
+                11795
+              ],
+              "cz_seeds": [
+                8611,
+                7873,
+                7171,
+                7557,
+                8052
+              ],
+              "elapsed_sec": 2.81
+            }
+          }
+        },
+        "Bravyi-Kitaev": {
+          "n_base_seeds": 1,
+          "logical_2q_mean": 2302.0,
+          "dep_med_mean": 16016.0,
+          "cz_med_mean": 11049.0,
+          "per_seed": {
+            "42": {
+              "logical_2q": 2302,
+              "dep_med": 16016.0,
+              "cz_med": 11049.0,
+              "dep_seeds": [
+                15946,
+                16191,
+                15435,
+                18231,
+                16016
+              ],
+              "cz_seeds": [
+                10658,
+                11456,
+                10130,
+                12063,
+                11049
+              ],
+              "elapsed_sec": 3.73
+            }
+          }
+        },
+        "JKMN-Sibling": {
+          "n_base_seeds": 1,
+          "logical_2q_mean": 2446.0,
+          "dep_med_mean": 16546.0,
+          "cz_med_mean": 11637.0,
+          "per_seed": {
+            "42": {
+              "logical_2q": 2446,
+              "dep_med": 16546.0,
+              "cz_med": 11637.0,
+              "dep_seeds": [
+                16719,
+                19127,
+                15848,
+                15961,
+                16546
+              ],
+              "cz_seeds": [
+                11786,
+                13575,
+                10978,
+                10747,
+                11637
+              ],
+              "elapsed_sec": 4.57
+            }
+          }
+        },
+        "Bonsai-HH (BFS)": {
+          "n_base_seeds": 1,
+          "logical_2q_mean": 2426.0,
+          "dep_med_mean": 17252.0,
+          "cz_med_mean": 11918.0,
+          "per_seed": {
+            "42": {
+              "logical_2q": 2426,
+              "dep_med": 17252.0,
+              "cz_med": 11918.0,
+              "dep_seeds": [
+                17534,
+                16077,
+                15893,
+                18576,
+                17252
+              ],
+              "cz_seeds": [
+                12087,
+                10818,
+                10770,
+                13004,
+                11918
+              ],
+              "elapsed_sec": 4.52
+            }
+          }
+        },
+        "HATT (Official)": {
+          "n_base_seeds": 1,
+          "logical_2q_mean": 2001.0,
+          "dep_med_mean": 13358.0,
+          "cz_med_mean": 9066.0,
+          "per_seed": {
+            "42": {
+              "logical_2q": 2001,
+              "dep_med": 13358.0,
+              "cz_med": 9066.0,
+              "dep_seeds": [
+                13667,
+                13085,
+                14387,
+                13128,
+                13358
+              ],
+              "cz_seeds": [
+                8958,
+                8912,
+                10057,
+                9066,
+                9346
+              ],
+              "elapsed_sec": 3.52
+            }
+          }
+        },
+        "HATT-Weighted": {
+          "n_base_seeds": 1,
+          "logical_2q_mean": 1645.0,
+          "dep_med_mean": 10168.0,
+          "cz_med_mean": 6810.0,
+          "per_seed": {
+            "42": {
+              "logical_2q": 1645,
+              "dep_med": 10168.0,
+              "cz_med": 6810.0,
+              "dep_seeds": [
+                10039,
+                10125,
+                10168,
+                10452,
+                10263
+              ],
+              "cz_seeds": [
+                6351,
+                6810,
+                6886,
+                7116,
+                6762
+              ],
+              "elapsed_sec": 3.05
+            }
+          }
+        },
+        "Yu-SA (Unr. 9-Class)": {
+          "n_base_seeds": 5,
+          "logical_2q_mean": 1970.2,
+          "dep_med_mean": 12780.6,
+          "cz_med_mean": 8691.0,
+          "per_seed": {
+            "42": {
+              "logical_2q": 2052,
+              "dep_med": 13134.0,
+              "cz_med": 9512.0,
+              "dep_seeds": [
+                13134,
+                13457,
+                13557,
+                12930,
+                12401
+              ],
+              "cz_seeds": [
+                9360,
+                9939,
+                9965,
+                9512,
+                8638
+              ],
+              "elapsed_sec": 3.9
+            },
+            "142": {
+              "logical_2q": 1865,
+              "dep_med": 11895.0,
+              "cz_med": 7784.0,
+              "dep_seeds": [
+                11416,
+                11895,
+                12049,
+                11691,
+                12460
+              ],
+              "cz_seeds": [
+                7682,
+                7754,
+                7910,
+                7784,
+                8037
+              ],
+              "elapsed_sec": 3.46
+            },
+            "242": {
+              "logical_2q": 1865,
+              "dep_med": 11895.0,
+              "cz_med": 7784.0,
+              "dep_seeds": [
+                11416,
+                11895,
+                12049,
+                11691,
+                12460
+              ],
+              "cz_seeds": [
+                7682,
+                7754,
+                7910,
+                7784,
+                8037
+              ],
+              "elapsed_sec": 3.28
+            },
+            "342": {
+              "logical_2q": 2174,
+              "dep_med": 14662.0,
+              "cz_med": 10154.0,
+              "dep_seeds": [
+                14112,
+                13967,
+                14662,
+                16235,
+                15037
+              ],
+              "cz_seeds": [
+                9704,
+                9888,
+                10154,
+                11543,
+                10888
+              ],
+              "elapsed_sec": 3.66
+            },
+            "442": {
+              "logical_2q": 1895,
+              "dep_med": 12317.0,
+              "cz_med": 8221.0,
+              "dep_seeds": [
+                12225,
+                12317,
+                13186,
+                12163,
+                12586
+              ],
+              "cz_seeds": [
+                8032,
+                8176,
+                8578,
+                8221,
+                8508
+              ],
+              "elapsed_sec": 3.38
+            }
+          }
+        },
+        "Yu-SA (5-Class)": {
+          "n_base_seeds": 5,
+          "logical_2q_mean": 1807.6,
+          "dep_med_mean": 11458.8,
+          "cz_med_mean": 7486.0,
+          "per_seed": {
+            "42": {
+              "logical_2q": 1851,
+              "dep_med": 11643.0,
+              "cz_med": 7681.0,
+              "dep_seeds": [
+                11584,
+                12601,
+                11619,
+                11643,
+                12011
+              ],
+              "cz_seeds": [
+                7681,
+                8300,
+                7564,
+                7613,
+                8050
+              ],
+              "elapsed_sec": 3.03
+            },
+            "142": {
+              "logical_2q": 1825,
+              "dep_med": 11735.0,
+              "cz_med": 7703.0,
+              "dep_seeds": [
+                11713,
+                11735,
+                11820,
+                11762,
+                11531
+              ],
+              "cz_seeds": [
+                7818,
+                7633,
+                7765,
+                7660,
+                7703
+              ],
+              "elapsed_sec": 2.99
+            },
+            "242": {
+              "logical_2q": 1711,
+              "dep_med": 10603.0,
+              "cz_med": 6805.0,
+              "dep_seeds": [
+                10314,
+                10059,
+                11069,
+                10603,
+                10830
+              ],
+              "cz_seeds": [
+                6741,
+                6725,
+                7687,
+                6844,
+                6805
+              ],
+              "elapsed_sec": 2.8
+            },
+            "342": {
+              "logical_2q": 1970,
+              "dep_med": 12757.0,
+              "cz_med": 8520.0,
+              "dep_seeds": [
+                12419,
+                13233,
+                12757,
+                12747,
+                12977
+              ],
+              "cz_seeds": [
+                8175,
+                8995,
+                8520,
+                8394,
+                8640
+              ],
+              "elapsed_sec": 2.84
+            },
+            "442": {
+              "logical_2q": 1681,
+              "dep_med": 10556.0,
+              "cz_med": 6721.0,
+              "dep_seeds": [
+                10895,
+                10262,
+                10556,
+                10684,
+                10468
+              ],
+              "cz_seeds": [
+                6828,
+                6636,
+                6838,
+                6716,
+                6721
+              ],
+              "elapsed_sec": 2.33
+            }
+          }
+        },
+        "SA-5Class (L)": {
+          "n_base_seeds": 5,
+          "logical_2q_mean": 1754.6,
+          "dep_med_mean": 11225.8,
+          "cz_med_mean": 7590.0,
+          "per_seed": {
+            "42": {
+              "logical_2q": 1735,
+              "dep_med": 10869.0,
+              "cz_med": 7517.0,
+              "dep_seeds": [
+                10333,
+                10869,
+                11002,
+                11700,
+                10716
+              ],
+              "cz_seeds": [
+                6910,
+                7521,
+                7517,
+                8156,
+                7238
+              ],
+              "elapsed_sec": 3.17
+            },
+            "142": {
+              "logical_2q": 1844,
+              "dep_med": 11808.0,
+              "cz_med": 7813.0,
+              "dep_seeds": [
+                11922,
+                11685,
+                11493,
+                12052,
+                11808
+              ],
+              "cz_seeds": [
+                7813,
+                7512,
+                7585,
+                7930,
+                8208
+              ],
+              "elapsed_sec": 2.93
+            },
+            "242": {
+              "logical_2q": 1664,
+              "dep_med": 10523.0,
+              "cz_med": 6895.0,
+              "dep_seeds": [
+                10843,
+                10500,
+                10555,
+                10523,
+                10197
+              ],
+              "cz_seeds": [
+                7474,
+                6615,
+                6921,
+                6895,
+                6679
+              ],
+              "elapsed_sec": 2.93
+            },
+            "342": {
+              "logical_2q": 1866,
+              "dep_med": 12406.0,
+              "cz_med": 8830.0,
+              "dep_seeds": [
+                13086,
+                12175,
+                12529,
+                12406,
+                12022
+              ],
+              "cz_seeds": [
+                8974,
+                8055,
+                8913,
+                8830,
+                7961
+              ],
+              "elapsed_sec": 3.28
+            },
+            "442": {
+              "logical_2q": 1664,
+              "dep_med": 10523.0,
+              "cz_med": 6895.0,
+              "dep_seeds": [
+                10843,
+                10500,
+                10555,
+                10523,
+                10197
+              ],
+              "cz_seeds": [
+                7474,
+                6615,
+                6921,
+                6895,
+                6679
+              ],
+              "elapsed_sec": 2.8
+            }
+          }
+        },
+        "RSD-5Class (Best-5)": {
+          "n_base_seeds": 5,
+          "logical_2q_mean": 1704.6,
+          "dep_med_mean": 10884.8,
+          "cz_med_mean": 7238.4,
+          "per_seed": {
+            "42": {
+              "logical_2q": 1704,
+              "dep_med": 10679.0,
+              "cz_med": 7064.0,
+              "dep_seeds": [
+                10258,
+                10664,
+                10924,
+                10679,
+                11292
+              ],
+              "cz_seeds": [
+                6880,
+                6695,
+                7252,
+                7064,
+                7847
+              ],
+              "elapsed_sec": 2.82
+            },
+            "142": {
+              "logical_2q": 1704,
+              "dep_med": 10661.0,
+              "cz_med": 7127.0,
+              "dep_seeds": [
+                10567,
+                10860,
+                10661,
+                11721,
+                10549
+              ],
+              "cz_seeds": [
+                7127,
+                7378,
+                7035,
+                7996,
+                6955
+              ],
+              "elapsed_sec": 2.88
+            },
+            "242": {
+              "logical_2q": 1664,
+              "dep_med": 10544.0,
+              "cz_med": 6895.0,
+              "dep_seeds": [
+                10860,
+                10488,
+                10556,
+                10544,
+                10194
+              ],
+              "cz_seeds": [
+                7474,
+                6615,
+                6921,
+                6895,
+                6679
+              ],
+              "elapsed_sec": 2.84
+            },
+            "342": {
+              "logical_2q": 1747,
+              "dep_med": 11861.0,
+              "cz_med": 8042.0,
+              "dep_seeds": [
+                12239,
+                11290,
+                11861,
+                10854,
+                11948
+              ],
+              "cz_seeds": [
+                8063,
+                7382,
+                8042,
+                7083,
+                8246
+              ],
+              "elapsed_sec": 3.14
+            },
+            "442": {
+              "logical_2q": 1704,
+              "dep_med": 10679.0,
+              "cz_med": 7064.0,
+              "dep_seeds": [
+                10258,
+                10664,
+                10924,
+                10679,
+                11292
+              ],
+              "cz_seeds": [
+                6880,
+                6695,
+                7252,
+                7064,
+                7847
+              ],
+              "elapsed_sec": 3.05
+            }
+          }
+        },
+        "HFCS (Span-2 Local)": {
+          "n_base_seeds": 1,
+          "logical_2q_mean": 1781.0,
+          "dep_med_mean": 11374.0,
+          "cz_med_mean": 7369.0,
+          "per_seed": {
+            "42": {
+              "logical_2q": 1781,
+              "dep_med": 11374.0,
+              "cz_med": 7369.0,
+              "dep_seeds": [
+                11351,
+                11374,
+                11510,
+                11314,
+                11529
+              ],
+              "cz_seeds": [
+                7507,
+                7369,
+                7359,
+                7253,
+                7765
+              ],
+              "elapsed_sec": 3.28
+            }
+          }
+        },
+        "HFCS (Default)": {
+          "n_base_seeds": 5,
+          "logical_2q_mean": 1664.0,
+          "dep_med_mean": 10523.0,
+          "cz_med_mean": 6895.0,
+          "per_seed": {
+            "42": {
+              "logical_2q": 1664,
+              "dep_med": 10523.0,
+              "cz_med": 6895.0,
+              "dep_seeds": [
+                10843,
+                10500,
+                10555,
+                10523,
+                10197
+              ],
+              "cz_seeds": [
+                7474,
+                6615,
+                6921,
+                6895,
+                6679
+              ],
+              "elapsed_sec": 2.77
+            },
+            "142": {
+              "logical_2q": 1664,
+              "dep_med": 10523.0,
+              "cz_med": 6895.0,
+              "dep_seeds": [
+                10843,
+                10500,
+                10555,
+                10523,
+                10197
+              ],
+              "cz_seeds": [
+                7474,
+                6615,
+                6921,
+                6895,
+                6679
+              ],
+              "elapsed_sec": 2.73
+            },
+            "242": {
+              "logical_2q": 1664,
+              "dep_med": 10523.0,
+              "cz_med": 6895.0,
+              "dep_seeds": [
+                10843,
+                10500,
+                10555,
+                10523,
+                10197
+              ],
+              "cz_seeds": [
+                7474,
+                6615,
+                6921,
+                6895,
+                6679
+              ],
+              "elapsed_sec": 2.69
+            },
+            "342": {
+              "logical_2q": 1664,
+              "dep_med": 10523.0,
+              "cz_med": 6895.0,
+              "dep_seeds": [
+                10843,
+                10500,
+                10555,
+                10523,
+                10197
+              ],
+              "cz_seeds": [
+                7474,
+                6615,
+                6921,
+                6895,
+                6679
+              ],
+              "elapsed_sec": 2.67
+            },
+            "442": {
+              "logical_2q": 1664,
+              "dep_med": 10523.0,
+              "cz_med": 6895.0,
+              "dep_seeds": [
+                10843,
+                10500,
+                10555,
+                10523,
+                10197
+              ],
+              "cz_seeds": [
+                7474,
+                6615,
+                6921,
+                6895,
+                6679
+              ],
+              "elapsed_sec": 2.9
+            }
+          }
+        },
+        "HFCS (No-S_CNOT)": {
+          "n_base_seeds": 5,
+          "logical_2q_mean": 1677.0,
+          "dep_med_mean": 10629.0,
+          "cz_med_mean": 7193.0,
+          "per_seed": {
+            "42": {
+              "logical_2q": 1677,
+              "dep_med": 10629.0,
+              "cz_med": 7193.0,
+              "dep_seeds": [
+                10304,
+                11254,
+                11406,
+                10130,
+                10629
+              ],
+              "cz_seeds": [
+                6666,
+                7688,
+                7768,
+                6985,
+                7193
+              ],
+              "elapsed_sec": 1.46
+            },
+            "142": {
+              "logical_2q": 1677,
+              "dep_med": 10629.0,
+              "cz_med": 7193.0,
+              "dep_seeds": [
+                10304,
+                11254,
+                11406,
+                10130,
+                10629
+              ],
+              "cz_seeds": [
+                6666,
+                7688,
+                7768,
+                6985,
+                7193
+              ],
+              "elapsed_sec": 1.41
+            },
+            "242": {
+              "logical_2q": 1677,
+              "dep_med": 10629.0,
+              "cz_med": 7193.0,
+              "dep_seeds": [
+                10304,
+                11254,
+                11406,
+                10130,
+                10629
+              ],
+              "cz_seeds": [
+                6666,
+                7688,
+                7768,
+                6985,
+                7193
+              ],
+              "elapsed_sec": 1.55
+            },
+            "342": {
+              "logical_2q": 1677,
+              "dep_med": 10629.0,
+              "cz_med": 7193.0,
+              "dep_seeds": [
+                10304,
+                11254,
+                11406,
+                10130,
+                10629
+              ],
+              "cz_seeds": [
+                6666,
+                7688,
+                7768,
+                6985,
+                7193
+              ],
+              "elapsed_sec": 1.42
+            },
+            "442": {
+              "logical_2q": 1677,
+              "dep_med": 10629.0,
+              "cz_med": 7193.0,
+              "dep_seeds": [
+                10304,
+                11254,
+                11406,
+                10130,
+                10629
+              ],
+              "cz_seeds": [
+                6666,
+                7688,
+                7768,
+                6985,
+                7193
+              ],
+              "elapsed_sec": 1.39
+            }
+          }
+        }
+      }
+    },
+    {
+      "molecule": "CO2_12q",
+      "n_qubits": 12,
+      "methods": {
+        "Jordan-Wigner": {
+          "n_base_seeds": 1,
+          "logical_2q_mean": 3015.0,
+          "dep_med_mean": 18896.0,
+          "cz_med_mean": 12964.0,
+          "per_seed": {
+            "42": {
+              "logical_2q": 3015,
+              "dep_med": 18896.0,
+              "cz_med": 12964.0,
+              "dep_seeds": [
+                18504,
+                18896,
+                19282,
+                18927,
+                18855
+              ],
+              "cz_seeds": [
+                12350,
+                12750,
+                12979,
+                12964,
+                12996
+              ],
+              "elapsed_sec": 6.18
+            }
+          }
+        },
+        "JW-Fiedler": {
+          "n_base_seeds": 1,
+          "logical_2q_mean": 2360.0,
+          "dep_med_mean": 14082.0,
+          "cz_med_mean": 9171.0,
+          "per_seed": {
+            "42": {
+              "logical_2q": 2360,
+              "dep_med": 14082.0,
+              "cz_med": 9171.0,
+              "dep_seeds": [
+                13549,
+                14082,
+                14239,
+                13625,
+                14227
+              ],
+              "cz_seeds": [
+                8325,
+                9171,
+                9447,
+                8710,
+                9393
+              ],
+              "elapsed_sec": 4.28
+            }
+          }
+        },
+        "Bravyi-Kitaev": {
+          "n_base_seeds": 1,
+          "logical_2q_mean": 2969.0,
+          "dep_med_mean": 19260.0,
+          "cz_med_mean": 12629.0,
+          "per_seed": {
+            "42": {
+              "logical_2q": 2969,
+              "dep_med": 19260.0,
+              "cz_med": 12629.0,
+              "dep_seeds": [
+                20264,
+                18262,
+                19417,
+                18994,
+                19260
+              ],
+              "cz_seeds": [
+                13636,
+                12068,
+                13218,
+                12600,
+                12629
+              ],
+              "elapsed_sec": 4.66
+            }
+          }
+        },
+        "JKMN-Sibling": {
+          "n_base_seeds": 1,
+          "logical_2q_mean": 3001.0,
+          "dep_med_mean": 20601.0,
+          "cz_med_mean": 14362.0,
+          "per_seed": {
+            "42": {
+              "logical_2q": 3001,
+              "dep_med": 20601.0,
+              "cz_med": 14362.0,
+              "dep_seeds": [
+                20601,
+                19566,
+                20891,
+                19220,
+                20804
+              ],
+              "cz_seeds": [
+                14362,
+                13231,
+                14669,
+                13433,
+                14529
+              ],
+              "elapsed_sec": 5.5
+            }
+          }
+        },
+        "Bonsai-HH (BFS)": {
+          "n_base_seeds": 1,
+          "logical_2q_mean": 3043.0,
+          "dep_med_mean": 19234.0,
+          "cz_med_mean": 13420.0,
+          "per_seed": {
+            "42": {
+              "logical_2q": 3043,
+              "dep_med": 19234.0,
+              "cz_med": 13420.0,
+              "dep_seeds": [
+                20548,
+                18887,
+                19227,
+                19234,
+                20050
+              ],
+              "cz_seeds": [
+                14244,
+                12797,
+                12954,
+                13529,
+                13420
+              ],
+              "elapsed_sec": 5.63
+            }
+          }
+        },
+        "HATT (Official)": {
+          "n_base_seeds": 1,
+          "logical_2q_mean": 2638.0,
+          "dep_med_mean": 17003.0,
+          "cz_med_mean": 11189.0,
+          "per_seed": {
+            "42": {
+              "logical_2q": 2638,
+              "dep_med": 17003.0,
+              "cz_med": 11189.0,
+              "dep_seeds": [
+                18206,
+                16146,
+                17003,
+                18231,
+                16992
+              ],
+              "cz_seeds": [
+                12196,
+                10519,
+                11189,
+                12173,
+                11086
+              ],
+              "elapsed_sec": 5.25
+            }
+          }
+        },
+        "HATT-Weighted": {
+          "n_base_seeds": 1,
+          "logical_2q_mean": 3015.0,
+          "dep_med_mean": 19483.0,
+          "cz_med_mean": 13018.0,
+          "per_seed": {
+            "42": {
+              "logical_2q": 3015,
+              "dep_med": 19483.0,
+              "cz_med": 13018.0,
+              "dep_seeds": [
+                19483,
+                18692,
+                19489,
+                19972,
+                18958
+              ],
+              "cz_seeds": [
+                12817,
+                13018,
+                13012,
+                13467,
+                13257
+              ],
+              "elapsed_sec": 5.77
+            }
+          }
+        },
+        "Yu-SA (Unr. 9-Class)": {
+          "n_base_seeds": 5,
+          "logical_2q_mean": 2308.2,
+          "dep_med_mean": 13373.6,
+          "cz_med_mean": 8320.0,
+          "per_seed": {
+            "42": {
+              "logical_2q": 2317,
+              "dep_med": 13112.0,
+              "cz_med": 8176.0,
+              "dep_seeds": [
+                13365,
+                13112,
+                12976,
+                13495,
+                12863
+              ],
+              "cz_seeds": [
+                8714,
+                8108,
+                8176,
+                8742,
+                7987
+              ],
+              "elapsed_sec": 4.01
+            },
+            "142": {
+              "logical_2q": 2306,
+              "dep_med": 13439.0,
+              "cz_med": 8356.0,
+              "dep_seeds": [
+                14111,
+                14146,
+                13439,
+                13019,
+                13076
+              ],
+              "cz_seeds": [
+                9471,
+                9074,
+                8356,
+                8022,
+                7915
+              ],
+              "elapsed_sec": 3.95
+            },
+            "242": {
+              "logical_2q": 2306,
+              "dep_med": 13439.0,
+              "cz_med": 8356.0,
+              "dep_seeds": [
+                14111,
+                14146,
+                13439,
+                13019,
+                13076
+              ],
+              "cz_seeds": [
+                9471,
+                9074,
+                8356,
+                8022,
+                7915
+              ],
+              "elapsed_sec": 3.95
+            },
+            "342": {
+              "logical_2q": 2306,
+              "dep_med": 13439.0,
+              "cz_med": 8356.0,
+              "dep_seeds": [
+                14111,
+                14146,
+                13439,
+                13019,
+                13076
+              ],
+              "cz_seeds": [
+                9471,
+                9074,
+                8356,
+                8022,
+                7915
+              ],
+              "elapsed_sec": 4.15
+            },
+            "442": {
+              "logical_2q": 2306,
+              "dep_med": 13439.0,
+              "cz_med": 8356.0,
+              "dep_seeds": [
+                14111,
+                14146,
+                13439,
+                13019,
+                13076
+              ],
+              "cz_seeds": [
+                9471,
+                9074,
+                8356,
+                8022,
+                7915
+              ],
+              "elapsed_sec": 4.14
+            }
+          }
+        },
+        "Yu-SA (5-Class)": {
+          "n_base_seeds": 5,
+          "logical_2q_mean": 2476.2,
+          "dep_med_mean": 15097.0,
+          "cz_med_mean": 9870.8,
+          "per_seed": {
+            "42": {
+              "logical_2q": 2311,
+              "dep_med": 13788.0,
+              "cz_med": 8640.0,
+              "dep_seeds": [
+                13757,
+                12981,
+                13789,
+                13902,
+                13788
+              ],
+              "cz_seeds": [
+                8633,
+                7981,
+                8640,
+                8960,
+                8844
+              ],
+              "elapsed_sec": 4.21
+            },
+            "142": {
+              "logical_2q": 2556,
+              "dep_med": 16355.0,
+              "cz_med": 10513.0,
+              "dep_seeds": [
+                16190,
+                16355,
+                16150,
+                16517,
+                16399
+              ],
+              "cz_seeds": [
+                10715,
+                10671,
+                10484,
+                10461,
+                10513
+              ],
+              "elapsed_sec": 4.13
+            },
+            "242": {
+              "logical_2q": 2425,
+              "dep_med": 14354.0,
+              "cz_med": 9736.0,
+              "dep_seeds": [
+                15757,
+                15109,
+                14234,
+                13984,
+                14354
+              ],
+              "cz_seeds": [
+                10934,
+                10352,
+                9178,
+                8855,
+                9736
+              ],
+              "elapsed_sec": 3.69
+            },
+            "342": {
+              "logical_2q": 2639,
+              "dep_med": 16026.0,
+              "cz_med": 10969.0,
+              "dep_seeds": [
+                15748,
+                15642,
+                16232,
+                16026,
+                16183
+              ],
+              "cz_seeds": [
+                10190,
+                10465,
+                11170,
+                10999,
+                10969
+              ],
+              "elapsed_sec": 3.98
+            },
+            "442": {
+              "logical_2q": 2450,
+              "dep_med": 14962.0,
+              "cz_med": 9496.0,
+              "dep_seeds": [
+                14262,
+                14883,
+                15479,
+                14962,
+                16816
+              ],
+              "cz_seeds": [
+                8904,
+                9496,
+                9793,
+                9299,
+                10948
+              ],
+              "elapsed_sec": 4.1
+            }
+          }
+        },
+        "SA-5Class (L)": {
+          "n_base_seeds": 5,
+          "logical_2q_mean": 2226.4,
+          "dep_med_mean": 12892.4,
+          "cz_med_mean": 8375.6,
+          "per_seed": {
+            "42": {
+              "logical_2q": 2122,
+              "dep_med": 12116.0,
+              "cz_med": 8057.0,
+              "dep_seeds": [
+                11737,
+                12116,
+                12050,
+                12297,
+                12566
+              ],
+              "cz_seeds": [
+                7501,
+                8209,
+                7832,
+                8158,
+                8057
+              ],
+              "elapsed_sec": 4.2
+            },
+            "142": {
+              "logical_2q": 2113,
+              "dep_med": 11694.0,
+              "cz_med": 7711.0,
+              "dep_seeds": [
+                11815,
+                11588,
+                11694,
+                11837,
+                11485
+              ],
+              "cz_seeds": [
+                7711,
+                7061,
+                8091,
+                7712,
+                7126
+              ],
+              "elapsed_sec": 4.06
+            },
+            "242": {
+              "logical_2q": 2399,
+              "dep_med": 14948.0,
+              "cz_med": 9645.0,
+              "dep_seeds": [
+                15091,
+                13813,
+                14948,
+                15405,
+                14708
+              ],
+              "cz_seeds": [
+                9814,
+                8784,
+                9645,
+                9897,
+                9317
+              ],
+              "elapsed_sec": 4.26
+            },
+            "342": {
+              "logical_2q": 2407,
+              "dep_med": 14208.0,
+              "cz_med": 9262.0,
+              "dep_seeds": [
+                14900,
+                13985,
+                14208,
+                13675,
+                14717
+              ],
+              "cz_seeds": [
+                10187,
+                9193,
+                9311,
+                8694,
+                9262
+              ],
+              "elapsed_sec": 4.03
+            },
+            "442": {
+              "logical_2q": 2091,
+              "dep_med": 11496.0,
+              "cz_med": 7203.0,
+              "dep_seeds": [
+                11713,
+                11043,
+                11496,
+                11724,
+                11485
+              ],
+              "cz_seeds": [
+                7534,
+                6879,
+                7515,
+                7203,
+                7078
+              ],
+              "elapsed_sec": 3.4
+            }
+          }
+        },
+        "RSD-5Class (Best-5)": {
+          "n_base_seeds": 5,
+          "logical_2q_mean": 2072.0,
+          "dep_med_mean": 11408.6,
+          "cz_med_mean": 7502.0,
+          "per_seed": {
+            "42": {
+              "logical_2q": 2073,
+              "dep_med": 11392.0,
+              "cz_med": 7656.0,
+              "dep_seeds": [
+                11392,
+                11636,
+                11661,
+                11050,
+                11315
+              ],
+              "cz_seeds": [
+                7412,
+                7744,
+                7695,
+                7141,
+                7656
+              ],
+              "elapsed_sec": 3.86
+            },
+            "142": {
+              "logical_2q": 2066,
+              "dep_med": 11447.0,
+              "cz_med": 7585.0,
+              "dep_seeds": [
+                11447,
+                11500,
+                11230,
+                11151,
+                11477
+              ],
+              "cz_seeds": [
+                7550,
+                7621,
+                7585,
+                7645,
+                7454
+              ],
+              "elapsed_sec": 3.97
+            },
+            "242": {
+              "logical_2q": 2078,
+              "dep_med": 11454.0,
+              "cz_med": 7448.0,
+              "dep_seeds": [
+                11426,
+                11797,
+                11133,
+                11454,
+                11839
+              ],
+              "cz_seeds": [
+                7448,
+                7713,
+                7250,
+                7322,
+                7763
+              ],
+              "elapsed_sec": 3.32
+            },
+            "342": {
+              "logical_2q": 2067,
+              "dep_med": 11463.0,
+              "cz_med": 7463.0,
+              "dep_seeds": [
+                11503,
+                11440,
+                11833,
+                11358,
+                11463
+              ],
+              "cz_seeds": [
+                7463,
+                7438,
+                7762,
+                7791,
+                7272
+              ],
+              "elapsed_sec": 3.19
+            },
+            "442": {
+              "logical_2q": 2076,
+              "dep_med": 11287.0,
+              "cz_med": 7358.0,
+              "dep_seeds": [
+                11145,
+                11696,
+                11214,
+                11287,
+                11608
+              ],
+              "cz_seeds": [
+                7358,
+                7320,
+                7192,
+                7894,
+                7935
+              ],
+              "elapsed_sec": 3.16
+            }
+          }
+        },
+        "HFCS (Span-2 Local)": {
+          "n_base_seeds": 1,
+          "logical_2q_mean": 2345.0,
+          "dep_med_mean": 14061.0,
+          "cz_med_mean": 9057.0,
+          "per_seed": {
+            "42": {
+              "logical_2q": 2345,
+              "dep_med": 14061.0,
+              "cz_med": 9057.0,
+              "dep_seeds": [
+                13829,
+                13640,
+                14648,
+                14104,
+                14061
+              ],
+              "cz_seeds": [
+                8599,
+                8515,
+                9319,
+                9057,
+                9152
+              ],
+              "elapsed_sec": 3.86
+            }
+          }
+        },
+        "HFCS (Default)": {
+          "n_base_seeds": 5,
+          "logical_2q_mean": 2177.8,
+          "dep_med_mean": 12454.0,
+          "cz_med_mean": 8106.8,
+          "per_seed": {
+            "42": {
+              "logical_2q": 2345,
+              "dep_med": 14061.0,
+              "cz_med": 9057.0,
+              "dep_seeds": [
+                13829,
+                13640,
+                14648,
+                14104,
+                14061
+              ],
+              "cz_seeds": [
+                8599,
+                8515,
+                9319,
+                9057,
+                9152
+              ],
+              "elapsed_sec": 3.86
+            },
+            "142": {
+              "logical_2q": 2077,
+              "dep_med": 11530.0,
+              "cz_med": 7550.0,
+              "dep_seeds": [
+                11690,
+                11530,
+                11378,
+                11596,
+                11526
+              ],
+              "cz_seeds": [
+                7517,
+                7185,
+                7550,
+                7677,
+                7730
+              ],
+              "elapsed_sec": 3.62
+            },
+            "242": {
+              "logical_2q": 2060,
+              "dep_med": 11363.0,
+              "cz_med": 7521.0,
+              "dep_seeds": [
+                11600,
+                11500,
+                11228,
+                11220,
+                11363
+              ],
+              "cz_seeds": [
+                7521,
+                7705,
+                6956,
+                7148,
+                7522
+              ],
+              "elapsed_sec": 2.94
+            },
+            "342": {
+              "logical_2q": 2345,
+              "dep_med": 14061.0,
+              "cz_med": 9057.0,
+              "dep_seeds": [
+                13829,
+                13640,
+                14648,
+                14104,
+                14061
+              ],
+              "cz_seeds": [
+                8599,
+                8515,
+                9319,
+                9057,
+                9152
+              ],
+              "elapsed_sec": 3.67
+            },
+            "442": {
+              "logical_2q": 2062,
+              "dep_med": 11255.0,
+              "cz_med": 7349.0,
+              "dep_seeds": [
+                11249,
+                11488,
+                11042,
+                11255,
+                11466
+              ],
+              "cz_seeds": [
+                7015,
+                7634,
+                7022,
+                7756,
+                7349
+              ],
+              "elapsed_sec": 2.95
+            }
+          }
+        },
+        "HFCS (No-S_CNOT)": {
+          "n_base_seeds": 5,
+          "logical_2q_mean": 2078.0,
+          "dep_med_mean": 11390.0,
+          "cz_med_mean": 7391.0,
+          "per_seed": {
+            "42": {
+              "logical_2q": 2078,
+              "dep_med": 11390.0,
+              "cz_med": 7391.0,
+              "dep_seeds": [
+                11390,
+                11424,
+                11211,
+                11689,
+                11311
+              ],
+              "cz_seeds": [
+                7476,
+                7391,
+                7515,
+                7382,
+                7217
+              ],
+              "elapsed_sec": 2.12
+            },
+            "142": {
+              "logical_2q": 2078,
+              "dep_med": 11390.0,
+              "cz_med": 7391.0,
+              "dep_seeds": [
+                11390,
+                11424,
+                11211,
+                11689,
+                11311
+              ],
+              "cz_seeds": [
+                7476,
+                7391,
+                7515,
+                7382,
+                7217
+              ],
+              "elapsed_sec": 2.0
+            },
+            "242": {
+              "logical_2q": 2078,
+              "dep_med": 11390.0,
+              "cz_med": 7391.0,
+              "dep_seeds": [
+                11390,
+                11424,
+                11211,
+                11689,
+                11311
+              ],
+              "cz_seeds": [
+                7476,
+                7391,
+                7515,
+                7382,
+                7217
+              ],
+              "elapsed_sec": 1.91
+            },
+            "342": {
+              "logical_2q": 2078,
+              "dep_med": 11390.0,
+              "cz_med": 7391.0,
+              "dep_seeds": [
+                11390,
+                11424,
+                11211,
+                11689,
+                11311
+              ],
+              "cz_seeds": [
+                7476,
+                7391,
+                7515,
+                7382,
+                7217
+              ],
+              "elapsed_sec": 2.05
+            },
+            "442": {
+              "logical_2q": 2078,
+              "dep_med": 11390.0,
+              "cz_med": 7391.0,
+              "dep_seeds": [
+                11390,
+                11424,
+                11211,
+                11689,
+                11311
+              ],
+              "cz_seeds": [
+                7476,
+                7391,
+                7515,
+                7382,
+                7217
+              ],
+              "elapsed_sec": 2.04
+            }
+          }
+        }
+      }
+    },
+    {
+      "molecule": "OXA-MA+CO2_12q",
+      "n_qubits": 12,
+      "methods": {
+        "Jordan-Wigner": {
+          "n_base_seeds": 1,
+          "logical_2q_mean": 12709.0,
+          "dep_med_mean": 78922.0,
+          "cz_med_mean": 53387.0,
+          "per_seed": {
+            "42": {
+              "logical_2q": 12709,
+              "dep_med": 78922.0,
+              "cz_med": 53387.0,
+              "dep_seeds": [
+                80207,
+                76923,
+                79358,
+                78922,
+                77853
+              ],
+              "cz_seeds": [
+                53633,
+                51089,
+                53752,
+                53387,
+                50958
+              ],
+              "elapsed_sec": 25.53
+            }
+          }
+        },
+        "JW-Fiedler": {
+          "n_base_seeds": 1,
+          "logical_2q_mean": 12639.0,
+          "dep_med_mean": 78136.0,
+          "cz_med_mean": 52843.0,
+          "per_seed": {
+            "42": {
+              "logical_2q": 12639,
+              "dep_med": 78136.0,
+              "cz_med": 52843.0,
+              "dep_seeds": [
+                75925,
+                78571,
+                78466,
+                78136,
+                77909
+              ],
+              "cz_seeds": [
+                49893,
+                53331,
+                53138,
+                52730,
+                52843
+              ],
+              "elapsed_sec": 25.96
+            }
+          }
+        },
+        "Bravyi-Kitaev": {
+          "n_base_seeds": 1,
+          "logical_2q_mean": 13195.0,
+          "dep_med_mean": 82787.0,
+          "cz_med_mean": 57169.0,
+          "per_seed": {
+            "42": {
+              "logical_2q": 13195,
+              "dep_med": 82787.0,
+              "cz_med": 57169.0,
+              "dep_seeds": [
+                82787,
+                83051,
+                83024,
+                82780,
+                79912
+              ],
+              "cz_seeds": [
+                57169,
+                57723,
+                57398,
+                57117,
+                52808
+              ],
+              "elapsed_sec": 28.78
+            }
+          }
+        },
+        "JKMN-Sibling": {
+          "n_base_seeds": 1,
+          "logical_2q_mean": 12982.0,
+          "dep_med_mean": 80053.0,
+          "cz_med_mean": 58621.0,
+          "per_seed": {
+            "42": {
+              "logical_2q": 12982,
+              "dep_med": 80053.0,
+              "cz_med": 58621.0,
+              "dep_seeds": [
+                80120,
+                80946,
+                80053,
+                80042,
+                80038
+              ],
+              "cz_seeds": [
+                58473,
+                59234,
+                58621,
+                58815,
+                58592
+              ],
+              "elapsed_sec": 28.77
+            }
+          }
+        },
+        "Bonsai-HH (BFS)": {
+          "n_base_seeds": 1,
+          "logical_2q_mean": 13291.0,
+          "dep_med_mean": 83581.0,
+          "cz_med_mean": 60018.0,
+          "per_seed": {
+            "42": {
+              "logical_2q": 13291,
+              "dep_med": 83581.0,
+              "cz_med": 60018.0,
+              "dep_seeds": [
+                84012,
+                81189,
+                83581,
+                82697,
+                83624
+              ],
+              "cz_seeds": [
+                60021,
+                56625,
+                60032,
+                60018,
+                59962
+              ],
+              "elapsed_sec": 29.48
+            }
+          }
+        },
+        "HATT (Official)": {
+          "n_base_seeds": 1,
+          "logical_2q_mean": 12342.0,
+          "dep_med_mean": 77597.0,
+          "cz_med_mean": 55292.0,
+          "per_seed": {
+            "42": {
+              "logical_2q": 12342,
+              "dep_med": 77597.0,
+              "cz_med": 55292.0,
+              "dep_seeds": [
+                75209,
+                77813,
+                75851,
+                77597,
+                77729
+              ],
+              "cz_seeds": [
+                51884,
+                55292,
+                52754,
+                55480,
+                55368
+              ],
+              "elapsed_sec": 26.17
+            }
+          }
+        },
+        "HATT-Weighted": {
+          "n_base_seeds": 1,
+          "logical_2q_mean": 12945.0,
+          "dep_med_mean": 80682.0,
+          "cz_med_mean": 54225.0,
+          "per_seed": {
+            "42": {
+              "logical_2q": 12945,
+              "dep_med": 80682.0,
+              "cz_med": 54225.0,
+              "dep_seeds": [
+                80642,
+                81105,
+                79170,
+                80682,
+                80870
+              ],
+              "cz_seeds": [
+                54419,
+                54225,
+                52782,
+                54034,
+                54422
+              ],
+              "elapsed_sec": 25.42
+            }
+          }
+        },
+        "Yu-SA (Unr. 9-Class)": {
+          "n_base_seeds": 5,
+          "logical_2q_mean": 12672.4,
+          "dep_med_mean": 76195.6,
+          "cz_med_mean": 54674.2,
+          "per_seed": {
+            "42": {
+              "logical_2q": 12472,
+              "dep_med": 75870.0,
+              "cz_med": 53725.0,
+              "dep_seeds": [
+                75870,
+                75652,
+                75711,
+                76066,
+                76390
+              ],
+              "cz_seeds": [
+                53952,
+                53725,
+                53427,
+                53971,
+                53424
+              ],
+              "elapsed_sec": 27.88
+            },
+            "142": {
+              "logical_2q": 12713,
+              "dep_med": 73897.0,
+              "cz_med": 55264.0,
+              "dep_seeds": [
+                73504,
+                74848,
+                73537,
+                74040,
+                73897
+              ],
+              "cz_seeds": [
+                55297,
+                54174,
+                55144,
+                55439,
+                55264
+              ],
+              "elapsed_sec": 24.59
+            },
+            "242": {
+              "logical_2q": 13041,
+              "dep_med": 79969.0,
+              "cz_med": 56845.0,
+              "dep_seeds": [
+                79876,
+                80338,
+                80454,
+                79969,
+                77505
+              ],
+              "cz_seeds": [
+                56831,
+                57265,
+                56845,
+                56855,
+                52611
+              ],
+              "elapsed_sec": 26.76
+            },
+            "342": {
+              "logical_2q": 12472,
+              "dep_med": 75870.0,
+              "cz_med": 53725.0,
+              "dep_seeds": [
+                75870,
+                75652,
+                75711,
+                76066,
+                76390
+              ],
+              "cz_seeds": [
+                53952,
+                53725,
+                53427,
+                53971,
+                53424
+              ],
+              "elapsed_sec": 27.53
+            },
+            "442": {
+              "logical_2q": 12664,
+              "dep_med": 75372.0,
+              "cz_med": 53812.0,
+              "dep_seeds": [
+                75372,
+                76338,
+                75234,
+                76191,
+                72851
+              ],
+              "cz_seeds": [
+                53812,
+                54006,
+                53683,
+                53846,
+                49078
+              ],
+              "elapsed_sec": 26.85
+            }
+          }
+        },
+        "Yu-SA (5-Class)": {
+          "n_base_seeds": 5,
+          "logical_2q_mean": 11324.4,
+          "dep_med_mean": 69084.6,
+          "cz_med_mean": 50041.8,
+          "per_seed": {
+            "42": {
+              "logical_2q": 11402,
+              "dep_med": 69461.0,
+              "cz_med": 50849.0,
+              "dep_seeds": [
+                68043,
+                72448,
+                69813,
+                69461,
+                67246
+              ],
+              "cz_seeds": [
+                47713,
+                50894,
+                50849,
+                50878,
+                47335
+              ],
+              "elapsed_sec": 21.95
+            },
+            "142": {
+              "logical_2q": 11792,
+              "dep_med": 72019.0,
+              "cz_med": 52671.0,
+              "dep_seeds": [
+                72019,
+                72563,
+                72339,
+                71696,
+                71231
+              ],
+              "cz_seeds": [
+                52671,
+                52926,
+                52306,
+                52973,
+                50112
+              ],
+              "elapsed_sec": 23.44
+            },
+            "242": {
+              "logical_2q": 10993,
+              "dep_med": 66569.0,
+              "cz_med": 47662.0,
+              "dep_seeds": [
+                66569,
+                66064,
+                67100,
+                66169,
+                66983
+              ],
+              "cz_seeds": [
+                47662,
+                47659,
+                47855,
+                47273,
+                48098
+              ],
+              "elapsed_sec": 22.46
+            },
+            "342": {
+              "logical_2q": 11114,
+              "dep_med": 68462.0,
+              "cz_med": 49297.0,
+              "dep_seeds": [
+                69033,
+                68954,
+                68462,
+                68309,
+                68438
+              ],
+              "cz_seeds": [
+                49227,
+                49538,
+                49393,
+                49051,
+                49297
+              ],
+              "elapsed_sec": 22.81
+            },
+            "442": {
+              "logical_2q": 11321,
+              "dep_med": 68912.0,
+              "cz_med": 49730.0,
+              "dep_seeds": [
+                68323,
+                68912,
+                68539,
+                69411,
+                70574
+              ],
+              "cz_seeds": [
+                49730,
+                49649,
+                50099,
+                49588,
+                50432
+              ],
+              "elapsed_sec": 23.34
+            }
+          }
+        },
+        "SA-5Class (L)": {
+          "n_base_seeds": 5,
+          "logical_2q_mean": 11612.8,
+          "dep_med_mean": 69893.6,
+          "cz_med_mean": 48496.0,
+          "per_seed": {
+            "42": {
+              "logical_2q": 10989,
+              "dep_med": 63275.0,
+              "cz_med": 43663.0,
+              "dep_seeds": [
+                63058,
+                62027,
+                63664,
+                63275,
+                64169
+              ],
+              "cz_seeds": [
+                44520,
+                42346,
+                44905,
+                43663,
+                43605
+              ],
+              "elapsed_sec": 23.05
+            },
+            "142": {
+              "logical_2q": 10955,
+              "dep_med": 63122.0,
+              "cz_med": 44146.0,
+              "dep_seeds": [
+                63276,
+                63122,
+                62726,
+                64141,
+                61988
+              ],
+              "cz_seeds": [
+                44146,
+                44223,
+                44330,
+                43929,
+                43933
+              ],
+              "elapsed_sec": 24.53
+            },
+            "242": {
+              "logical_2q": 12226,
+              "dep_med": 78150.0,
+              "cz_med": 54079.0,
+              "dep_seeds": [
+                77569,
+                75428,
+                78574,
+                78154,
+                78150
+              ],
+              "cz_seeds": [
+                54452,
+                51443,
+                54424,
+                54079,
+                53789
+              ],
+              "elapsed_sec": 27.8
+            },
+            "342": {
+              "logical_2q": 12851,
+              "dep_med": 82160.0,
+              "cz_med": 57452.0,
+              "dep_seeds": [
+                82267,
+                80886,
+                81038,
+                82767,
+                82160
+              ],
+              "cz_seeds": [
+                57452,
+                55222,
+                57528,
+                57660,
+                57377
+              ],
+              "elapsed_sec": 29.1
+            },
+            "442": {
+              "logical_2q": 11043,
+              "dep_med": 62761.0,
+              "cz_med": 43140.0,
+              "dep_seeds": [
+                62584,
+                62822,
+                62559,
+                63260,
+                62761
+              ],
+              "cz_seeds": [
+                42724,
+                44379,
+                43140,
+                44789,
+                42518
+              ],
+              "elapsed_sec": 24.21
+            }
+          }
+        },
+        "RSD-5Class (Best-5)": {
+          "n_base_seeds": 5,
+          "logical_2q_mean": 11030.2,
+          "dep_med_mean": 63893.0,
+          "cz_med_mean": 45060.4,
+          "per_seed": {
+            "42": {
+              "logical_2q": 10914,
+              "dep_med": 63070.0,
+              "cz_med": 44621.0,
+              "dep_seeds": [
+                63070,
+                61995,
+                63717,
+                63345,
+                62807
+              ],
+              "cz_seeds": [
+                44621,
+                42411,
+                45232,
+                45461,
+                43001
+              ],
+              "elapsed_sec": 25.42
+            },
+            "142": {
+              "logical_2q": 10894,
+              "dep_med": 62724.0,
+              "cz_med": 44661.0,
+              "dep_seeds": [
+                62724,
+                64140,
+                62284,
+                63263,
+                61654
+              ],
+              "cz_seeds": [
+                44661,
+                45140,
+                44533,
+                44686,
+                42547
+              ],
+              "elapsed_sec": 26.15
+            },
+            "242": {
+              "logical_2q": 10852,
+              "dep_med": 61902.0,
+              "cz_med": 42879.0,
+              "dep_seeds": [
+                61767,
+                61902,
+                61335,
+                61970,
+                62248
+              ],
+              "cz_seeds": [
+                42879,
+                42492,
+                44142,
+                44433,
+                42459
+              ],
+              "elapsed_sec": 21.83
+            },
+            "342": {
+              "logical_2q": 10964,
+              "dep_med": 62018.0,
+              "cz_med": 44397.0,
+              "dep_seeds": [
+                61163,
+                65096,
+                61847,
+                62935,
+                62018
+              ],
+              "cz_seeds": [
+                44397,
+                45410,
+                44367,
+                44968,
+                42710
+              ],
+              "elapsed_sec": 22.57
+            },
+            "442": {
+              "logical_2q": 11527,
+              "dep_med": 69751.0,
+              "cz_med": 48744.0,
+              "dep_seeds": [
+                70077,
+                67851,
+                70062,
+                69751,
+                68121
+              ],
+              "cz_seeds": [
+                49453,
+                45977,
+                49451,
+                48744,
+                45668
+              ],
+              "elapsed_sec": 23.29
+            }
+          }
+        },
+        "HFCS (Span-2 Local)": {
+          "n_base_seeds": 1,
+          "logical_2q_mean": 12639.0,
+          "dep_med_mean": 78136.0,
+          "cz_med_mean": 52843.0,
+          "per_seed": {
+            "42": {
+              "logical_2q": 12639,
+              "dep_med": 78136.0,
+              "cz_med": 52843.0,
+              "dep_seeds": [
+                75925,
+                78571,
+                78466,
+                78136,
+                77909
+              ],
+              "cz_seeds": [
+                49893,
+                53331,
+                53138,
+                52730,
+                52843
+              ],
+              "elapsed_sec": 25.55
+            }
+          }
+        },
+        "HFCS (Default)": {
+          "n_base_seeds": 5,
+          "logical_2q_mean": 11031.2,
+          "dep_med_mean": 64016.4,
+          "cz_med_mean": 45033.4,
+          "per_seed": {
+            "42": {
+              "logical_2q": 10933,
+              "dep_med": 62456.0,
+              "cz_med": 43156.0,
+              "dep_seeds": [
+                62320,
+                62456,
+                62431,
+                62458,
+                62508
+              ],
+              "cz_seeds": [
+                43156,
+                42830,
+                44404,
+                44440,
+                42429
+              ],
+              "elapsed_sec": 23.5
+            },
+            "142": {
+              "logical_2q": 11511,
+              "dep_med": 70088.0,
+              "cz_med": 49588.0,
+              "dep_seeds": [
+                70088,
+                67655,
+                70313,
+                70893,
+                68127
+              ],
+              "cz_seeds": [
+                49925,
+                45974,
+                49773,
+                49588,
+                46025
+              ],
+              "elapsed_sec": 23.62
+            },
+            "242": {
+              "logical_2q": 10873,
+              "dep_med": 61944.0,
+              "cz_med": 43409.0,
+              "dep_seeds": [
+                63037,
+                61891,
+                62569,
+                61944,
+                61204
+              ],
+              "cz_seeds": [
+                43409,
+                42326,
+                44409,
+                44515,
+                42333
+              ],
+              "elapsed_sec": 24.27
+            },
+            "342": {
+              "logical_2q": 10855,
+              "dep_med": 62735.0,
+              "cz_med": 44630.0,
+              "dep_seeds": [
+                62735,
+                61409,
+                62928,
+                63237,
+                61350
+              ],
+              "cz_seeds": [
+                44630,
+                42006,
+                44960,
+                44875,
+                42271
+              ],
+              "elapsed_sec": 23.83
+            },
+            "442": {
+              "logical_2q": 10984,
+              "dep_med": 62859.0,
+              "cz_med": 44384.0,
+              "dep_seeds": [
+                62159,
+                62859,
+                63081,
+                62283,
+                62938
+              ],
+              "cz_seeds": [
+                44395,
+                42920,
+                44384,
+                44135,
+                44449
+              ],
+              "elapsed_sec": 23.94
+            }
+          }
+        },
+        "HFCS (No-S_CNOT)": {
+          "n_base_seeds": 5,
+          "logical_2q_mean": 11093.2,
+          "dep_med_mean": 65192.2,
+          "cz_med_mean": 46275.6,
+          "per_seed": {
+            "42": {
+              "logical_2q": 10875,
+              "dep_med": 61622.0,
+              "cz_med": 44104.0,
+              "dep_seeds": [
+                61967,
+                61919,
+                61622,
+                61131,
+                61053
+              ],
+              "cz_seeds": [
+                44183,
+                42516,
+                44375,
+                44104,
+                41876
+              ],
+              "elapsed_sec": 12.57
+            },
+            "142": {
+              "logical_2q": 11455,
+              "dep_med": 70170.0,
+              "cz_med": 49456.0,
+              "dep_seeds": [
+                71149,
+                68454,
+                70170,
+                71042,
+                68027
+              ],
+              "cz_seeds": [
+                49461,
+                46093,
+                49574,
+                49456,
+                45846
+              ],
+              "elapsed_sec": 12.37
+            },
+            "242": {
+              "logical_2q": 10875,
+              "dep_med": 61626.0,
+              "cz_med": 44104.0,
+              "dep_seeds": [
+                61958,
+                61915,
+                61626,
+                61148,
+                61058
+              ],
+              "cz_seeds": [
+                44183,
+                42516,
+                44375,
+                44104,
+                41876
+              ],
+              "elapsed_sec": 11.45
+            },
+            "342": {
+              "logical_2q": 10806,
+              "dep_med": 62373.0,
+              "cz_med": 44258.0,
+              "dep_seeds": [
+                62373,
+                61562,
+                63164,
+                62579,
+                61991
+              ],
+              "cz_seeds": [
+                44258,
+                41796,
+                44999,
+                44889,
+                42097
+              ],
+              "elapsed_sec": 10.08
+            },
+            "442": {
+              "logical_2q": 11455,
+              "dep_med": 70170.0,
+              "cz_med": 49456.0,
+              "dep_seeds": [
+                71149,
+                68454,
+                70170,
+                71042,
+                68027
+              ],
+              "cz_seeds": [
+                49461,
+                46093,
+                49574,
+                49456,
+                45846
+              ],
+              "elapsed_sec": 10.42
+            }
+          }
+        }
+      }
+    },
+    {
+      "molecule": "H2O_16q",
+      "n_qubits": 16,
+      "methods": {
+        "Jordan-Wigner": {
+          "n_base_seeds": 1,
+          "logical_2q_mean": 13134.0,
+          "dep_med_mean": 91237.0,
+          "cz_med_mean": 65793.0,
+          "per_seed": {
+            "42": {
+              "logical_2q": 13134,
+              "dep_med": 91237.0,
+              "cz_med": 65793.0,
+              "dep_seeds": [
+                91366,
+                91237,
+                90507,
+                90581,
+                92156
+              ],
+              "cz_seeds": [
+                66019,
+                65793,
+                65692,
+                66082,
+                64861
+              ],
+              "elapsed_sec": 27.24
+            }
+          }
+        },
+        "JW-Fiedler": {
+          "n_base_seeds": 1,
+          "logical_2q_mean": 9358.0,
+          "dep_med_mean": 59341.0,
+          "cz_med_mean": 41047.0,
+          "per_seed": {
+            "42": {
+              "logical_2q": 9358,
+              "dep_med": 59341.0,
+              "cz_med": 41047.0,
+              "dep_seeds": [
+                60069,
+                58951,
+                59341,
+                59522,
+                59320
+              ],
+              "cz_seeds": [
+                41081,
+                41047,
+                40746,
+                40921,
+                41355
+              ],
+              "elapsed_sec": 19.39
+            }
+          }
+        },
+        "Bravyi-Kitaev": {
+          "n_base_seeds": 1,
+          "logical_2q_mean": 12339.0,
+          "dep_med_mean": 87308.0,
+          "cz_med_mean": 62497.0,
+          "per_seed": {
+            "42": {
+              "logical_2q": 12339,
+              "dep_med": 87308.0,
+              "cz_med": 62497.0,
+              "dep_seeds": [
+                87510,
+                86979,
+                87771,
+                87308,
+                85903
+              ],
+              "cz_seeds": [
+                62261,
+                62977,
+                62497,
+                62436,
+                62551
+              ],
+              "elapsed_sec": 25.1
+            }
+          }
+        },
+        "JKMN-Sibling": {
+          "n_base_seeds": 1,
+          "logical_2q_mean": 12391.0,
+          "dep_med_mean": 86077.0,
+          "cz_med_mean": 64995.0,
+          "per_seed": {
+            "42": {
+              "logical_2q": 12391,
+              "dep_med": 86077.0,
+              "cz_med": 64995.0,
+              "dep_seeds": [
+                86593,
+                85611,
+                86077,
+                85651,
+                86276
+              ],
+              "cz_seeds": [
+                65180,
+                65142,
+                64995,
+                64940,
+                64634
+              ],
+              "elapsed_sec": 27.99
+            }
+          }
+        },
+        "Bonsai-HH (BFS)": {
+          "n_base_seeds": 1,
+          "logical_2q_mean": 12870.0,
+          "dep_med_mean": 88663.0,
+          "cz_med_mean": 66297.0,
+          "per_seed": {
+            "42": {
+              "logical_2q": 12870,
+              "dep_med": 88663.0,
+              "cz_med": 66297.0,
+              "dep_seeds": [
+                88434,
+                88732,
+                88663,
+                88715,
+                88140
+              ],
+              "cz_seeds": [
+                66655,
+                66380,
+                66297,
+                66103,
+                66036
+              ],
+              "elapsed_sec": 29.64
+            }
+          }
+        },
+        "HATT (Official)": {
+          "n_base_seeds": 1,
+          "logical_2q_mean": 10283.0,
+          "dep_med_mean": 68447.0,
+          "cz_med_mean": 50446.0,
+          "per_seed": {
+            "42": {
+              "logical_2q": 10283,
+              "dep_med": 68447.0,
+              "cz_med": 50446.0,
+              "dep_seeds": [
+                68331,
+                69547,
+                68447,
+                68195,
+                69265
+              ],
+              "cz_seeds": [
+                50446,
+                50803,
+                50329,
+                50649,
+                49999
+              ],
+              "elapsed_sec": 21.73
+            }
+          }
+        },
+        "HATT-Weighted": {
+          "n_base_seeds": 1,
+          "logical_2q_mean": 9363.0,
+          "dep_med_mean": 61035.0,
+          "cz_med_mean": 42711.0,
+          "per_seed": {
+            "42": {
+              "logical_2q": 9363,
+              "dep_med": 61035.0,
+              "cz_med": 42711.0,
+              "dep_seeds": [
+                60480,
+                61647,
+                60896,
+                61035,
+                61295
+              ],
+              "cz_seeds": [
+                42676,
+                42897,
+                42665,
+                42750,
+                42711
+              ],
+              "elapsed_sec": 20.0
+            }
+          }
+        },
+        "Yu-SA (Unr. 9-Class)": {
+          "n_base_seeds": 5,
+          "logical_2q_mean": 9299.0,
+          "dep_med_mean": 58869.0,
+          "cz_med_mean": 41542.0,
+          "per_seed": {
+            "42": {
+              "logical_2q": 9299,
+              "dep_med": 58869.0,
+              "cz_med": 41542.0,
+              "dep_seeds": [
+                58749,
+                58948,
+                59029,
+                58500,
+                58869
+              ],
+              "cz_seeds": [
+                41542,
+                41803,
+                41356,
+                41764,
+                41239
+              ],
+              "elapsed_sec": 19.92
+            },
+            "142": {
+              "logical_2q": 9299,
+              "dep_med": 58869.0,
+              "cz_med": 41542.0,
+              "dep_seeds": [
+                58749,
+                58948,
+                59029,
+                58500,
+                58869
+              ],
+              "cz_seeds": [
+                41542,
+                41803,
+                41356,
+                41764,
+                41239
+              ],
+              "elapsed_sec": 20.3
+            },
+            "242": {
+              "logical_2q": 9299,
+              "dep_med": 58869.0,
+              "cz_med": 41542.0,
+              "dep_seeds": [
+                58749,
+                58948,
+                59029,
+                58500,
+                58869
+              ],
+              "cz_seeds": [
+                41542,
+                41803,
+                41356,
+                41764,
+                41239
+              ],
+              "elapsed_sec": 19.27
+            },
+            "342": {
+              "logical_2q": 9299,
+              "dep_med": 58869.0,
+              "cz_med": 41542.0,
+              "dep_seeds": [
+                58749,
+                58948,
+                59029,
+                58500,
+                58869
+              ],
+              "cz_seeds": [
+                41542,
+                41803,
+                41356,
+                41764,
+                41239
+              ],
+              "elapsed_sec": 18.62
+            },
+            "442": {
+              "logical_2q": 9299,
+              "dep_med": 58869.0,
+              "cz_med": 41542.0,
+              "dep_seeds": [
+                58749,
+                58948,
+                59029,
+                58500,
+                58869
+              ],
+              "cz_seeds": [
+                41542,
+                41803,
+                41356,
+                41764,
+                41239
+              ],
+              "elapsed_sec": 19.24
+            }
+          }
+        },
+        "Yu-SA (5-Class)": {
+          "n_base_seeds": 5,
+          "logical_2q_mean": 9944.4,
+          "dep_med_mean": 65650.0,
+          "cz_med_mean": 47954.6,
+          "per_seed": {
+            "42": {
+              "logical_2q": 9299,
+              "dep_med": 58869.0,
+              "cz_med": 41542.0,
+              "dep_seeds": [
+                58749,
+                58948,
+                59029,
+                58500,
+                58869
+              ],
+              "cz_seeds": [
+                41542,
+                41803,
+                41356,
+                41764,
+                41239
+              ],
+              "elapsed_sec": 18.46
+            },
+            "142": {
+              "logical_2q": 9299,
+              "dep_med": 58869.0,
+              "cz_med": 41542.0,
+              "dep_seeds": [
+                58749,
+                58948,
+                59029,
+                58500,
+                58869
+              ],
+              "cz_seeds": [
+                41542,
+                41803,
+                41356,
+                41764,
+                41239
+              ],
+              "elapsed_sec": 18.65
+            },
+            "242": {
+              "logical_2q": 10554,
+              "dep_med": 70830.0,
+              "cz_med": 53307.0,
+              "dep_seeds": [
+                70868,
+                71155,
+                70756,
+                70537,
+                70830
+              ],
+              "cz_seeds": [
+                52765,
+                52978,
+                53440,
+                53311,
+                53307
+              ],
+              "elapsed_sec": 19.57
+            },
+            "342": {
+              "logical_2q": 10358,
+              "dep_med": 71686.0,
+              "cz_med": 52415.0,
+              "dep_seeds": [
+                70624,
+                71686,
+                72036,
+                72073,
+                70914
+              ],
+              "cz_seeds": [
+                52415,
+                52320,
+                53003,
+                52659,
+                52216
+              ],
+              "elapsed_sec": 19.28
+            },
+            "442": {
+              "logical_2q": 10212,
+              "dep_med": 67996.0,
+              "cz_med": 50967.0,
+              "dep_seeds": [
+                67840,
+                68286,
+                67996,
+                66494,
+                68134
+              ],
+              "cz_seeds": [
+                50967,
+                51173,
+                50755,
+                50316,
+                51457
+              ],
+              "elapsed_sec": 20.3
+            }
+          }
+        },
+        "SA-5Class (L)": {
+          "n_base_seeds": 5,
+          "logical_2q_mean": 9358.0,
+          "dep_med_mean": 60595.4,
+          "cz_med_mean": 42943.8,
+          "per_seed": {
+            "42": {
+              "logical_2q": 9306,
+              "dep_med": 61257.0,
+              "cz_med": 43616.0,
+              "dep_seeds": [
+                61247,
+                61741,
+                61151,
+                61257,
+                62062
+              ],
+              "cz_seeds": [
+                43258,
+                43538,
+                43874,
+                43761,
+                43616
+              ],
+              "elapsed_sec": 20.96
+            },
+            "142": {
+              "logical_2q": 9584,
+              "dep_med": 63442.0,
+              "cz_med": 45922.0,
+              "dep_seeds": [
+                64067,
+                63140,
+                63060,
+                63733,
+                63442
+              ],
+              "cz_seeds": [
+                46116,
+                45595,
+                46097,
+                45922,
+                45784
+              ],
+              "elapsed_sec": 19.32
+            },
+            "242": {
+              "logical_2q": 9300,
+              "dep_med": 59426.0,
+              "cz_med": 41727.0,
+              "dep_seeds": [
+                59426,
+                59745,
+                59806,
+                59113,
+                58779
+              ],
+              "cz_seeds": [
+                41670,
+                41727,
+                42126,
+                42157,
+                41538
+              ],
+              "elapsed_sec": 21.32
+            },
+            "342": {
+              "logical_2q": 9300,
+              "dep_med": 59426.0,
+              "cz_med": 41727.0,
+              "dep_seeds": [
+                59426,
+                59745,
+                59806,
+                59113,
+                58779
+              ],
+              "cz_seeds": [
+                41670,
+                41727,
+                42126,
+                42157,
+                41538
+              ],
+              "elapsed_sec": 21.56
+            },
+            "442": {
+              "logical_2q": 9300,
+              "dep_med": 59426.0,
+              "cz_med": 41727.0,
+              "dep_seeds": [
+                59426,
+                59745,
+                59806,
+                59113,
+                58779
+              ],
+              "cz_seeds": [
+                41670,
+                41727,
+                42126,
+                42157,
+                41538
+              ],
+              "elapsed_sec": 19.27
+            }
+          }
+        },
+        "RSD-5Class (Best-5)": {
+          "n_base_seeds": 5,
+          "logical_2q_mean": 9265.6,
+          "dep_med_mean": 59350.0,
+          "cz_med_mean": 41955.4,
+          "per_seed": {
+            "42": {
+              "logical_2q": 9300,
+              "dep_med": 59426.0,
+              "cz_med": 41727.0,
+              "dep_seeds": [
+                59426,
+                59745,
+                59806,
+                59113,
+                58779
+              ],
+              "cz_seeds": [
+                41670,
+                41727,
+                42126,
+                42157,
+                41538
+              ],
+              "elapsed_sec": 19.08
+            },
+            "142": {
+              "logical_2q": 9168,
+              "dep_med": 59099.0,
+              "cz_med": 42164.0,
+              "dep_seeds": [
+                58487,
+                59099,
+                59519,
+                59098,
+                59378
+              ],
+              "cz_seeds": [
+                41871,
+                42475,
+                42382,
+                41888,
+                42164
+              ],
+              "elapsed_sec": 18.26
+            },
+            "242": {
+              "logical_2q": 9260,
+              "dep_med": 59373.0,
+              "cz_med": 42432.0,
+              "dep_seeds": [
+                59373,
+                59513,
+                59643,
+                58617,
+                58315
+              ],
+              "cz_seeds": [
+                42612,
+                42753,
+                42278,
+                42373,
+                42432
+              ],
+              "elapsed_sec": 20.82
+            },
+            "342": {
+              "logical_2q": 9300,
+              "dep_med": 59426.0,
+              "cz_med": 41727.0,
+              "dep_seeds": [
+                59426,
+                59745,
+                59806,
+                59113,
+                58779
+              ],
+              "cz_seeds": [
+                41670,
+                41727,
+                42126,
+                42157,
+                41538
+              ],
+              "elapsed_sec": 19.81
+            },
+            "442": {
+              "logical_2q": 9300,
+              "dep_med": 59426.0,
+              "cz_med": 41727.0,
+              "dep_seeds": [
+                59426,
+                59745,
+                59806,
+                59113,
+                58779
+              ],
+              "cz_seeds": [
+                41670,
+                41727,
+                42126,
+                42157,
+                41538
+              ],
+              "elapsed_sec": 20.32
+            }
+          }
+        },
+        "HFCS (Span-2 Local)": {
+          "n_base_seeds": 1,
+          "logical_2q_mean": 9300.0,
+          "dep_med_mean": 59426.0,
+          "cz_med_mean": 41727.0,
+          "per_seed": {
+            "42": {
+              "logical_2q": 9300,
+              "dep_med": 59426.0,
+              "cz_med": 41727.0,
+              "dep_seeds": [
+                59426,
+                59745,
+                59806,
+                59113,
+                58779
+              ],
+              "cz_seeds": [
+                41670,
+                41727,
+                42126,
+                42157,
+                41538
+              ],
+              "elapsed_sec": 18.77
+            }
+          }
+        },
+        "HFCS (Default)": {
+          "n_base_seeds": 5,
+          "logical_2q_mean": 9300.0,
+          "dep_med_mean": 59426.0,
+          "cz_med_mean": 41727.0,
+          "per_seed": {
+            "42": {
+              "logical_2q": 9300,
+              "dep_med": 59426.0,
+              "cz_med": 41727.0,
+              "dep_seeds": [
+                59426,
+                59745,
+                59806,
+                59113,
+                58779
+              ],
+              "cz_seeds": [
+                41670,
+                41727,
+                42126,
+                42157,
+                41538
+              ],
+              "elapsed_sec": 19.61
+            },
+            "142": {
+              "logical_2q": 9300,
+              "dep_med": 59426.0,
+              "cz_med": 41727.0,
+              "dep_seeds": [
+                59426,
+                59745,
+                59806,
+                59113,
+                58779
+              ],
+              "cz_seeds": [
+                41670,
+                41727,
+                42126,
+                42157,
+                41538
+              ],
+              "elapsed_sec": 20.07
+            },
+            "242": {
+              "logical_2q": 9300,
+              "dep_med": 59426.0,
+              "cz_med": 41727.0,
+              "dep_seeds": [
+                59426,
+                59745,
+                59806,
+                59113,
+                58779
+              ],
+              "cz_seeds": [
+                41670,
+                41727,
+                42126,
+                42157,
+                41538
+              ],
+              "elapsed_sec": 19.15
+            },
+            "342": {
+              "logical_2q": 9300,
+              "dep_med": 59426.0,
+              "cz_med": 41727.0,
+              "dep_seeds": [
+                59426,
+                59745,
+                59806,
+                59113,
+                58779
+              ],
+              "cz_seeds": [
+                41670,
+                41727,
+                42126,
+                42157,
+                41538
+              ],
+              "elapsed_sec": 19.03
+            },
+            "442": {
+              "logical_2q": 9300,
+              "dep_med": 59426.0,
+              "cz_med": 41727.0,
+              "dep_seeds": [
+                59426,
+                59745,
+                59806,
+                59113,
+                58779
+              ],
+              "cz_seeds": [
+                41670,
+                41727,
+                42126,
+                42157,
+                41538
+              ],
+              "elapsed_sec": 18.63
+            }
+          }
+        },
+        "HFCS (No-S_CNOT)": {
+          "n_base_seeds": 5,
+          "logical_2q_mean": 9507.0,
+          "dep_med_mean": 60457.0,
+          "cz_med_mean": 42131.0,
+          "per_seed": {
+            "42": {
+              "logical_2q": 9507,
+              "dep_med": 60457.0,
+              "cz_med": 42131.0,
+              "dep_seeds": [
+                60457,
+                59886,
+                60669,
+                60141,
+                60617
+              ],
+              "cz_seeds": [
+                41758,
+                42131,
+                42817,
+                42111,
+                42369
+              ],
+              "elapsed_sec": 8.58
+            },
+            "142": {
+              "logical_2q": 9507,
+              "dep_med": 60457.0,
+              "cz_med": 42131.0,
+              "dep_seeds": [
+                60457,
+                59886,
+                60669,
+                60141,
+                60617
+              ],
+              "cz_seeds": [
+                41758,
+                42131,
+                42817,
+                42111,
+                42369
+              ],
+              "elapsed_sec": 13.03
+            },
+            "242": {
+              "logical_2q": 9507,
+              "dep_med": 60457.0,
+              "cz_med": 42131.0,
+              "dep_seeds": [
+                60457,
+                59886,
+                60669,
+                60141,
+                60617
+              ],
+              "cz_seeds": [
+                41758,
+                42131,
+                42817,
+                42111,
+                42369
+              ],
+              "elapsed_sec": 16.3
+            },
+            "342": {
+              "logical_2q": 9507,
+              "dep_med": 60457.0,
+              "cz_med": 42131.0,
+              "dep_seeds": [
+                60457,
+                59886,
+                60669,
+                60141,
+                60617
+              ],
+              "cz_seeds": [
+                41758,
+                42131,
+                42817,
+                42111,
+                42369
+              ],
+              "elapsed_sec": 16.31
+            },
+            "442": {
+              "logical_2q": 9507,
+              "dep_med": 60457.0,
+              "cz_med": 42131.0,
+              "dep_seeds": [
+                60457,
+                59886,
+                60669,
+                60141,
+                60617
+              ],
+              "cz_seeds": [
+                41758,
+                42131,
+                42817,
+                42111,
+                42369
+              ],
+              "elapsed_sec": 8.42
+            }
+          }
+        }
+      }
+    }
+  ],
+  "trotter_error_validation": {
+    "times": [
+      0.1,
+      0.3
+    ],
+    "systems": {
+      "OXA-MA+CO2_8q": {
+        "n_qubits": 8,
+        "methods": {
+          "Bravyi-Kitaev": {
+            "t=0.1": {
+              "seq_hf_infidelity": 1.2e-06,
+              "tket_hf_infidelity": 1.2e-06,
+              "seq_hf_l2": 0.001076,
+              "tket_hf_l2": 0.001076,
+              "seq_fci_infidelity": 1.2e-06,
+              "tket_fci_infidelity": 1.2e-06,
+              "seq_fci_l2": 0.001088,
+              "tket_fci_l2": 0.001088,
+              "seq_spectral_err": 0.00201,
+              "tket_spectral_err": 0.00201
+            },
+            "t=0.3": {
+              "seq_hf_infidelity": 9.32e-05,
+              "tket_hf_infidelity": 9.32e-05,
+              "seq_hf_l2": 0.009654,
+              "tket_hf_l2": 0.009654,
+              "seq_fci_infidelity": 9.54e-05,
+              "tket_fci_infidelity": 9.54e-05,
+              "seq_fci_l2": 0.009766,
+              "tket_fci_l2": 0.009766,
+              "seq_spectral_err": 0.018036,
+              "tket_spectral_err": 0.018036
+            }
+          },
+          "JW-Fiedler": {
+            "t=0.1": {
+              "seq_hf_infidelity": 1.2e-06,
+              "tket_hf_infidelity": 1.2e-06,
+              "seq_hf_l2": 0.001076,
+              "tket_hf_l2": 0.001076,
+              "seq_fci_infidelity": 1.2e-06,
+              "tket_fci_infidelity": 1.2e-06,
+              "seq_fci_l2": 0.001088,
+              "tket_fci_l2": 0.001088,
+              "seq_spectral_err": 0.00201,
+              "tket_spectral_err": 0.00201
+            },
+            "t=0.3": {
+              "seq_hf_infidelity": 9.32e-05,
+              "tket_hf_infidelity": 9.32e-05,
+              "seq_hf_l2": 0.009654,
+              "tket_hf_l2": 0.009654,
+              "seq_fci_infidelity": 9.54e-05,
+              "tket_fci_infidelity": 9.54e-05,
+              "seq_fci_l2": 0.009766,
+              "tket_fci_l2": 0.009766,
+              "seq_spectral_err": 0.018036,
+              "tket_spectral_err": 0.018036
+            }
+          },
+          "HATT-Weighted": {
+            "t=0.1": {
+              "seq_hf_infidelity": 1.2e-06,
+              "tket_hf_infidelity": 1.2e-06,
+              "seq_hf_l2": 0.001076,
+              "tket_hf_l2": 0.001076,
+              "seq_fci_infidelity": 1.2e-06,
+              "tket_fci_infidelity": 1.2e-06,
+              "seq_fci_l2": 0.001088,
+              "tket_fci_l2": 0.001088,
+              "seq_spectral_err": 0.00201,
+              "tket_spectral_err": 0.00201
+            },
+            "t=0.3": {
+              "seq_hf_infidelity": 9.32e-05,
+              "tket_hf_infidelity": 9.32e-05,
+              "seq_hf_l2": 0.009654,
+              "tket_hf_l2": 0.009654,
+              "seq_fci_infidelity": 9.54e-05,
+              "tket_fci_infidelity": 9.54e-05,
+              "seq_fci_l2": 0.009766,
+              "tket_fci_l2": 0.009766,
+              "seq_spectral_err": 0.018036,
+              "tket_spectral_err": 0.018036
+            }
+          },
+          "Yu-SA (5-Class)": {
+            "t=0.1": {
+              "seq_hf_infidelity": 1.2e-06,
+              "tket_hf_infidelity": 1.2e-06,
+              "seq_hf_l2": 0.001076,
+              "tket_hf_l2": 0.001076,
+              "seq_fci_infidelity": 1.2e-06,
+              "tket_fci_infidelity": 1.2e-06,
+              "seq_fci_l2": 0.001088,
+              "tket_fci_l2": 0.001088,
+              "seq_spectral_err": 0.00201,
+              "tket_spectral_err": 0.00201
+            },
+            "t=0.3": {
+              "seq_hf_infidelity": 9.32e-05,
+              "tket_hf_infidelity": 9.32e-05,
+              "seq_hf_l2": 0.009654,
+              "tket_hf_l2": 0.009654,
+              "seq_fci_infidelity": 9.54e-05,
+              "tket_fci_infidelity": 9.54e-05,
+              "seq_fci_l2": 0.009766,
+              "tket_fci_l2": 0.009766,
+              "seq_spectral_err": 0.018036,
+              "tket_spectral_err": 0.018036
+            }
+          },
+          "RSD-5Class (Best-5)": {
+            "t=0.1": {
+              "seq_hf_infidelity": 1.2e-06,
+              "tket_hf_infidelity": 1.2e-06,
+              "seq_hf_l2": 0.001076,
+              "tket_hf_l2": 0.001076,
+              "seq_fci_infidelity": 1.2e-06,
+              "tket_fci_infidelity": 1.2e-06,
+              "seq_fci_l2": 0.001088,
+              "tket_fci_l2": 0.001088,
+              "seq_spectral_err": 0.00201,
+              "tket_spectral_err": 0.00201
+            },
+            "t=0.3": {
+              "seq_hf_infidelity": 9.32e-05,
+              "tket_hf_infidelity": 9.32e-05,
+              "seq_hf_l2": 0.009654,
+              "tket_hf_l2": 0.009654,
+              "seq_fci_infidelity": 9.54e-05,
+              "tket_fci_infidelity": 9.54e-05,
+              "seq_fci_l2": 0.009766,
+              "tket_fci_l2": 0.009766,
+              "seq_spectral_err": 0.018036,
+              "tket_spectral_err": 0.018036
+            }
+          },
+          "HFCS (Default)": {
+            "t=0.1": {
+              "seq_hf_infidelity": 1.2e-06,
+              "tket_hf_infidelity": 1.2e-06,
+              "seq_hf_l2": 0.001076,
+              "tket_hf_l2": 0.001076,
+              "seq_fci_infidelity": 1.2e-06,
+              "tket_fci_infidelity": 1.2e-06,
+              "seq_fci_l2": 0.001088,
+              "tket_fci_l2": 0.001088,
+              "seq_spectral_err": 0.00201,
+              "tket_spectral_err": 0.00201
+            },
+            "t=0.3": {
+              "seq_hf_infidelity": 9.32e-05,
+              "tket_hf_infidelity": 9.32e-05,
+              "seq_hf_l2": 0.009654,
+              "tket_hf_l2": 0.009654,
+              "seq_fci_infidelity": 9.54e-05,
+              "tket_fci_infidelity": 9.54e-05,
+              "seq_fci_l2": 0.009766,
+              "tket_fci_l2": 0.009766,
+              "seq_spectral_err": 0.018036,
+              "tket_spectral_err": 0.018036
+            }
+          }
+        }
+      },
+      "LiH_10q": {
+        "n_qubits": 10,
+        "methods": {
+          "Bravyi-Kitaev": {
+            "t=0.1": {
+              "seq_hf_infidelity": 1e-06,
+              "tket_hf_infidelity": 1e-06,
+              "seq_hf_l2": 0.000999,
+              "tket_hf_l2": 0.000999,
+              "seq_fci_infidelity": 9e-07,
+              "tket_fci_infidelity": 9e-07,
+              "seq_fci_l2": 0.00093,
+              "tket_fci_l2": 0.00093
+            },
+            "t=0.3": {
+              "seq_hf_infidelity": 7.67e-05,
+              "tket_hf_infidelity": 7.67e-05,
+              "seq_hf_l2": 0.008755,
+              "tket_hf_l2": 0.008755,
+              "seq_fci_infidelity": 6.64e-05,
+              "tket_fci_infidelity": 6.64e-05,
+              "seq_fci_l2": 0.008151,
+              "tket_fci_l2": 0.008151
+            }
+          },
+          "JW-Fiedler": {
+            "t=0.1": {
+              "seq_hf_infidelity": 1e-06,
+              "tket_hf_infidelity": 1e-06,
+              "seq_hf_l2": 0.000999,
+              "tket_hf_l2": 0.000999,
+              "seq_fci_infidelity": 9e-07,
+              "tket_fci_infidelity": 9e-07,
+              "seq_fci_l2": 0.00093,
+              "tket_fci_l2": 0.00093
+            },
+            "t=0.3": {
+              "seq_hf_infidelity": 7.67e-05,
+              "tket_hf_infidelity": 7.67e-05,
+              "seq_hf_l2": 0.008755,
+              "tket_hf_l2": 0.008755,
+              "seq_fci_infidelity": 6.64e-05,
+              "tket_fci_infidelity": 6.64e-05,
+              "seq_fci_l2": 0.008151,
+              "tket_fci_l2": 0.008151
+            }
+          },
+          "HATT-Weighted": {
+            "t=0.1": {
+              "seq_hf_infidelity": 1e-06,
+              "tket_hf_infidelity": 1e-06,
+              "seq_hf_l2": 0.000999,
+              "tket_hf_l2": 0.000999,
+              "seq_fci_infidelity": 9e-07,
+              "tket_fci_infidelity": 9e-07,
+              "seq_fci_l2": 0.00093,
+              "tket_fci_l2": 0.00093
+            },
+            "t=0.3": {
+              "seq_hf_infidelity": 7.67e-05,
+              "tket_hf_infidelity": 7.67e-05,
+              "seq_hf_l2": 0.008755,
+              "tket_hf_l2": 0.008755,
+              "seq_fci_infidelity": 6.64e-05,
+              "tket_fci_infidelity": 6.64e-05,
+              "seq_fci_l2": 0.008151,
+              "tket_fci_l2": 0.008151
+            }
+          },
+          "Yu-SA (5-Class)": {
+            "t=0.1": {
+              "seq_hf_infidelity": 1e-06,
+              "tket_hf_infidelity": 1e-06,
+              "seq_hf_l2": 0.000999,
+              "tket_hf_l2": 0.000999,
+              "seq_fci_infidelity": 9e-07,
+              "tket_fci_infidelity": 9e-07,
+              "seq_fci_l2": 0.00093,
+              "tket_fci_l2": 0.00093
+            },
+            "t=0.3": {
+              "seq_hf_infidelity": 7.67e-05,
+              "tket_hf_infidelity": 7.67e-05,
+              "seq_hf_l2": 0.008755,
+              "tket_hf_l2": 0.008755,
+              "seq_fci_infidelity": 6.64e-05,
+              "tket_fci_infidelity": 6.64e-05,
+              "seq_fci_l2": 0.008151,
+              "tket_fci_l2": 0.008151
+            }
+          },
+          "RSD-5Class (Best-5)": {
+            "t=0.1": {
+              "seq_hf_infidelity": 1e-06,
+              "tket_hf_infidelity": 1e-06,
+              "seq_hf_l2": 0.000999,
+              "tket_hf_l2": 0.000999,
+              "seq_fci_infidelity": 9e-07,
+              "tket_fci_infidelity": 9e-07,
+              "seq_fci_l2": 0.00093,
+              "tket_fci_l2": 0.00093
+            },
+            "t=0.3": {
+              "seq_hf_infidelity": 7.67e-05,
+              "tket_hf_infidelity": 7.67e-05,
+              "seq_hf_l2": 0.008755,
+              "tket_hf_l2": 0.008755,
+              "seq_fci_infidelity": 6.64e-05,
+              "tket_fci_infidelity": 6.64e-05,
+              "seq_fci_l2": 0.008151,
+              "tket_fci_l2": 0.008151
+            }
+          },
+          "HFCS (Default)": {
+            "t=0.1": {
+              "seq_hf_infidelity": 1e-06,
+              "tket_hf_infidelity": 1e-06,
+              "seq_hf_l2": 0.000999,
+              "tket_hf_l2": 0.000999,
+              "seq_fci_infidelity": 9e-07,
+              "tket_fci_infidelity": 9e-07,
+              "seq_fci_l2": 0.00093,
+              "tket_fci_l2": 0.00093
+            },
+            "t=0.3": {
+              "seq_hf_infidelity": 7.67e-05,
+              "tket_hf_infidelity": 7.67e-05,
+              "seq_hf_l2": 0.008755,
+              "tket_hf_l2": 0.008755,
+              "seq_fci_infidelity": 6.64e-05,
+              "tket_fci_infidelity": 6.64e-05,
+              "seq_fci_l2": 0.008151,
+              "tket_fci_l2": 0.008151
+            }
+          }
+        }
+      }
+    },
+    "elapsed_sec": 198.25
+  }
+}

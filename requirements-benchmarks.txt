@@ -1,0 +1,13 @@
+# Exact pinned benchmark environment (tested on Python 3.12.14, Apple Silicon)
+# Install the package first, then pinned benchmark dependencies:
+#   pip install -e . && pip install -r requirements-benchmarks.txt
+numpy==2.5.5
+scipy==1.18.1
+pyscf==2.15.0
+qiskit==2.6.3
+qiskit-aer==0.18.4
+pennylane==0.45.1
+matplotlib==3.11.2
+pytest==9.2.0
+pytest-cov==7.1.0
+pytket==2.18.6
