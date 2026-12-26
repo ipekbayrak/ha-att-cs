@@ -536,8 +536,8 @@ def make_fig3(comp: dict, tket: dict, out_dir: Path):
     ax2.axvline(6.5, color="#555555", linestyle="-.", linewidth=0.95, zorder=4)
     ax2.text(2.95, 1.56, "8–16q Full Seq (5-seed GM)\nHFCS* & pRSD-B5* 0.63×BK",
              ha="center", va="top", fontsize=6.3, fontweight="bold", color=C_SLATE, linespacing=1.22)
-    ax2.text(8.62, 1.56, "20–24q Top-600 (5-seed GM)\npRSD-B5* 0.49, HATT-W 0.52, HFCS* 0.54",
-             ha="center", va="top", fontsize=6.0, fontweight="bold", color=C_HFCS, linespacing=1.22)
+    ax2.text(8.78, 1.56, "20–24q Top-600 (5-seed GM)\npRSD-B5* 0.49, HATT-W 0.52, HFCS* 0.54",
+             ha="center", va="top", fontsize=5.7, fontweight="bold", color=C_HFCS, linespacing=1.22)
 
     ax2.set_xticks(x)
     ax2.set_xticklabels(labels, fontsize=7.2)
